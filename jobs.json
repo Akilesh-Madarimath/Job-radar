@@ -18,14 +18,6 @@
       "matchScore": 55
     },
     {
-      "title": "AI Platform Architect – GenAI, LLM &#38; Agentic AI",
-      "company": "PROSTAFF Schweiz GmbH",
-      "location": "Bern",
-      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/ai-platform-architect-genai-llm-38-agentic-ai-bern-228862",
-      "source": "Arbeitnow",
-      "matchScore": 40
-    },
-    {
       "title": "Finance and Strategy Data Analyst",
       "company": "Stripe",
       "location": "Bengaluru",
@@ -65,6 +57,23 @@
       "experience": "Not specified",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8031260?gh_jid=8031260",
+      "matchScore": 35
+    },
+    {
+      "title": "Senior Machine Learning Engineer",
+      "company": "Coinbase",
+      "location": "Remote - India",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;span&gt;&lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt;&lt;/span&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions&lt;/p&gt;&lt;/div&gt;&lt;p&gt;The CX Intelligence team is part of Coinbase’s Enterprise Applications and Architecture org and builds the customer-facing and internal CX experiences that connect the Help Center, chatbots (CBCB), and agent workflows. The team owns the multi-agent platform which powers coinbase chat, Help Center and agent tooling surfaces, partnering closely with Conversation Design, CX, and other Engg teams to deliver secure, compliant, and scalable AI-powered support. Our work provides the trusted and accurate automated and agent-assisted experiences—helping customers get answers faster while enabling human agents to resolve cases more effectively.&lt;br&gt;&lt;br&gt;We are hiring an IC5 Machine Learning Engineer to drive the evolution of our conversational ecosystem by building a seamless hybrid vendor-internal chatbot experience. You will lead the design and implementation of a sophisticated unified orchestration layer that coordinates interactions between vendor AI, internal multi-agent systems, and human participants. This role is pivotal in managing complex state transitions, context sharing, and intent routing across a distributed environment. You’ll thrive here if you enjoy high ownership, architecting complex hand-off logic between disparate LLM frameworks, and building reliable AI-enabled products that are fast, measurable, and scalable.&lt;/p&gt;\n&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Architect and deploy the orchestration layer that manages state transitions, context sharing, and intent routing across vendor and internal LLM frameworks in a distributed conversational environment.&lt;/li&gt;\n&lt;li&gt;Build production-grade Python services that bridge advanced ML/AI research with reliable, measurable customer-facing products.&lt;/li&gt;\n&lt;li&gt;Lead end-to-end project execution for complex ML initiatives, managing priorities, technical trade-offs, and cross-functional dependencies from design through delivery.&lt;/li&gt;\n&lt;li&gt;Establish best practices for system design, coding standards, and AI/ML development workflows across the team.&lt;/li&gt;\n&lt;li&gt;Mentor engineers on architectural integrity and modern AI/ML patterns, raising the technical bar for the broader team.&lt;/li&gt;\n&lt;li&gt;Conduct design reviews to ensure every feature meets Coinbase&#39;s standards for security, scalability, and performance.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of professional experience in machine learning and software engineering, with a track record of shipping production-grade ML services at scale.&lt;/li&gt;\n&lt;li&gt;Hands-on expertise building with modern AI architectures (LLMs, deep learning) and the generative AI ecosystem, including frameworks such as LangGraph, LangSmith, Google ADK, Vertex AI, or AWS Bedrock.&lt;/li&gt;\n&lt;li&gt;Deep proficiency in Python with demonstrated ability to write clean, maintainable, highly-tested production code.&lt;/li&gt;\n&lt;li&gt;Specialized knowledge in at least one domain: NLP, information retrieval, computer vision, or advanced statistical modeling.&lt;/li&gt;\n&lt;li&gt;Proven ability to write technical design documents and present ML system architectures to cross-functional stakeholders, translating complex technical concepts for non-technical audiences.&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;li&gt;Demonstrates the ability to responsibly use generative AI tools and copilots (e.g., LibreChat, Gemini, Glean) in daily workflows, continuously learn as tools evolve, and apply human‑in‑the‑loop practices to deliver business‑ready outputs and drive measurable improvements in efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong&gt;Pay Transparency Notice:&lt;/strong&gt; The target annual &lt;strong&gt;base&lt;/strong&gt; salary for this position can range as detailed below. Total compensation may&lt;strong&gt; &lt;/strong&gt;also include equity and bonus eligibility and benefits (including medical, dental, and vision).&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Annual base salary range (excluding equity and bonus):&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;₹6,612,600&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;₹6,612,600 INR&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;ul&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;strong&gt;&lt;em&gt;Application Limit: &lt;/em&gt;&lt;/strong&gt;Candidates may submit a maximum of 3 applications within a 6-month period.&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Equal Opportunity Employer: &lt;/strong&gt;Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;US Applicants: &lt;/strong&gt;View&lt;a href=&quot;https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf&quot;&gt; Employee Rights&lt;/a&gt;,&lt;a href=&quot;https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf&quot;&gt; Know Your Rights&lt;/a&gt;, and&lt;a href=&quot;https://static-assets.coinbase.com/e-verify.pdf&quot;&gt; E-Verify&lt;/a&gt; Notice of Participation.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Accommodations: &lt;/strong&gt;If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com.&amp;nbsp;Need screen reading technology?&lt;a href=&quot;https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn&quot;&gt; Click here&lt;/a&gt; to download a free compatible screen reader and view the&lt;a href=&quot;http://www.chromevox.com/tutorial/&quot;&gt;&lt;strong&gt; &lt;/strong&gt;tutorial&lt;/a&gt;.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Data Privacy &amp;amp; Arbitration: &lt;/strong&gt;By submitting your application, you agree to our&lt;a href=&quot;https://www.coinbase.com/legal/applicant_privacy_notice&quot;&gt; Candidate Privacy Notice&lt;/a&gt;. US applicants: By submitting your application, you agree to&lt;a href=&quot;https://www.coinbase.com/legal/application-arbitration-agreement&quot;&gt; Arbitration of Disputes&lt;/a&gt;.&lt;br&gt;&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;",
+      "skills": [
+        "python",
+        "machine learning",
+        "deep learning",
+        "nlp"
+      ],
+      "salary": "Not specified",
+      "experience": "Not specified",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/7739592?gh_jid=7739592",
       "matchScore": 35
     },
     {
@@ -119,6 +128,14 @@
       "matchScore": 35
     },
     {
+      "title": "Data Scientist",
+      "company": "wppmedia",
+      "location": "Eindhoven",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wppmedia/data-scientist-eindhoven-389889",
+      "source": "Arbeitnow",
+      "matchScore": 30
+    },
+    {
       "title": "Data Scientist, Enterprise Analytics",
       "company": "GitLab",
       "location": "UK Only",
@@ -163,7 +180,7 @@
     {
       "title": "PhD Data Scientist, Intern",
       "company": "Stripe",
-      "location": "Toronto",
+      "location": "New York, Seattle, South San Francisco HQ",
       "description": "&lt;h2&gt;Who we are&lt;/h2&gt;\n&lt;h3&gt;About Stripe&lt;/h3&gt;\n&lt;p&gt;Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale. More than 10 million &lt;a href=&quot;https://stripe.com/customers&quot;&gt;businesses&lt;/a&gt; build on Stripe, spanning the economic frontier—from solo founders to established enterprises—united by a practical focus on growth. The most ambitious companies in the world use Stripe as core infrastructure to grow faster. They process trillions of dollars a year on Stripe, equivalent to around 1.6% of global GDP. While economic growth makes everyone better off, open markets also enable greater variety. When any business can easily serve a global customer base, the quality and diversity of products in the world increase, and craft and creativity are unleashed into the smallest niches. Our own growth is wholly contingent on the success of the businesses building on Stripe. We therefore invest back into our technology at an unusual rate. We make &lt;a href=&quot;https://stripe.com/roadmap&quot;&gt;upgrades to our products&lt;/a&gt; every single day to deliver compounding gains to our customers. We maintain some of the most &lt;a href=&quot;https://status.stripe.com/&quot;&gt;reliable APIs&lt;/a&gt; on the internet. We build entirely new &lt;a href=&quot;https://tempo.xyz/&quot;&gt;pieces&lt;/a&gt; of &lt;a href=&quot;https://mpp.dev/&quot;&gt;financial&lt;/a&gt; &lt;a href=&quot;https://joinopenstandard.com/&quot;&gt;infrastructure&lt;/a&gt; to enable new ideas. And our significant advances in &lt;a href=&quot;https://stripe.com/radar&quot;&gt;risk and fraud&lt;/a&gt; infrastructure over many years are making the internet economy safer and more accessible.&lt;/p&gt;\n&lt;p&gt;Though people at Stripe don’t tend to take themselves seriously, Stripe is a fairly serious place: our customers are depending on us for their livelihoods. We admire ambition, intensity, curiosity, humility, and rigor. The most effective people become knowledgeable about many domains besides their own. Any company is an applied exercise in understanding some aspect of society or the market. In working with so many (especially the new and innovative ones), we think that Stripe is one of the very best places to learn about how the world works.&lt;/p&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;About the team&lt;/h3&gt;\n&lt;p&gt;Our Data Science team partners deeply with teams across Stripe to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. We&#39;re looking for data scientists with a passion for analyzing data, building machine learning and statistical models, and running experiments to drive impact. Our Fraud, Losses, and Financial Crime Data Science team builds the models and data products that protect Stripe and its users from fraud, account takeover, and financial crime. We own the full fraud and loss modeling stack - from account takeover detection and card fraud classification to merchant-level loss estimation, unsupervised anomaly detection, and financial crime risk modeling. We partner with Fraud Engineering, Financial Crimes Engineering, and Risk Operations to bring these systems into production and ensure they have measurable impact on Stripe&#39;s financial integrity and user trust.&lt;/p&gt;\n&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;\n&lt;h2&gt;What you’ll do&lt;/h2&gt;\n&lt;p&gt;As an intern at Stripe you’ll work on projects across our stack that directly impact the way millions of businesses operate. You’ll own problems end to end with the support of your manager and teammates. It’s an opportunity to work alongside some of the most creative and technically rigorous data analysts and scientists in the industry. You&#39;ll partner deeply with teams across Stripe to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. You&#39;ll work closely with partners to extract insights from the rich and complex data at Stripe. You&#39;ll build metrics, scalable data pipelines, dashboards, and reports to inform and run the business. You&#39;ll deliver actionable business recommendations through analyses and data storytelling.&lt;/p&gt;\n&lt;p&gt;Our internship program is competitive and the expectations are high.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;h3&gt;Responsibilities&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Applying probability distributions, statistical inference, and hypothesis testing to quantify uncertainty and evaluate business outcomes&lt;/li&gt;\n&lt;li&gt;Using Python or R for data analysis, data processing, visualizations, statistical modeling, machine learning, predictive analytics, automation, and implementing causal inference and experimental analyses&lt;/li&gt;\n&lt;li&gt;Building, training, and evaluating predictive models across regression and classification tasks for bias-variance trade-offs and model selection&lt;/li&gt;\n&lt;li&gt;Modeling temporal dependencies, seasonality, and trend decomposition to generate and evaluate time-series predictions&lt;/li&gt;\n&lt;li&gt;Identifying structural patterns, clusters, and outliers in unlabeled data&lt;/li&gt;\n&lt;li&gt;Deploying models in production and adjusting model thresholds to improve performance&lt;/li&gt;\n&lt;li&gt;Designing, running, and analyzing complex experiments and leveraging causal inference designs&lt;/li&gt;\n&lt;li&gt;Using SQL and Spark to create, transform, and analyze large datasets&lt;/li&gt;\n&lt;li&gt;Learn quickly by asking great questions, finding how to work with your mentor and teammates effectively, and communicating the status of your work clearly&lt;/li&gt;\n&lt;li&gt;Present your work to the Data Science team, partner teams, and fellow interns.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;h2&gt;Who you are&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Ambitious builder: You’re energized by building solutions without clear precedent and solving problems with far-reaching consequences. Successful Stripes are deeply curious, and prefer the joy of discovery to the comfort of certainty.&lt;/li&gt;\n&lt;li&gt;Rigorous thinker: You appreciate that things worth doing are rarely simple. You enjoy working on problems that have never been tackled before.&lt;/li&gt;\n&lt;li&gt;Adaptable problem solver: You adapt quickly and treat obstacles as opportunities. At Stripe we embrace kindness while encouraging Stripes to take measured risks and act boldly, even in the absence of consensus.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;Minimum requirements&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Enrolled in a quantitative &lt;strong&gt;&lt;em&gt;PhD program&lt;/em&gt;&lt;/strong&gt; (e.g. Data Science, Statistics, Economics, Mathematics, etc.) with the expectation of graduating in December 2027 or spring/summer 2028&lt;/li&gt;\n&lt;li&gt;Experience with SQL and a scientific computing language (such as Python, R, etc.)&lt;/li&gt;\n&lt;li&gt;Proficiency with AI tools to accelerate model development, analysis, and coding&lt;/li&gt;\n&lt;li&gt;Experience communicating and collaborating with multidisciplinary stakeholders in a team environment&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;Preferred qualifications&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience writing and debugging data pipelines&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to evaluate and receive feedback from mentors, peers, and stakeholders via experience from previous internships or other multi-person projects&lt;/li&gt;\n&lt;li&gt;Ability to learn new systems and form an understanding of those systems, through independent research and working with a mentor and subject matter experts&lt;/li&gt;\n&lt;/ul&gt;",
       "skills": [
         "python",
@@ -173,7 +190,7 @@
       "salary": "Not specified",
       "experience": "Not specified",
       "source": "Greenhouse",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194285",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194283",
       "matchScore": 30
     },
     {
@@ -205,18 +222,18 @@
       "matchScore": 30
     },
     {
-      "title": "AI Engineer (Agentic)",
-      "company": "Coreweaveu",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/coreweaveu/ai-engineer-agentic-london-372631",
+      "title": "Applied AI Engineer, Enterprise",
+      "company": "anthropic",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/anthropic/applied-ai-engineer-enterprise-paris-359204",
       "source": "Arbeitnow",
       "matchScore": 25
     },
     {
-      "title": "Senior AI / GenAI Engineer (Inputmanagement / Dokumente)",
-      "company": "PROSTAFF Schweiz GmbH",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-ai-genai-engineer-inputmanagement-dokumente-zurich-245150",
+      "title": "AI Engineer (all genders) CH",
+      "company": "BSI Software",
+      "location": "Baden, Aargau, Schweiz",
+      "url": "https://www.arbeitnow.ch/jobs/companies/bsi-software/ai-engineer-all-genders-ch-baden-130636",
       "source": "Arbeitnow",
       "matchScore": 25
     },
@@ -249,20 +266,6 @@
       "matchScore": 25
     },
     {
-      "title": "Engineering Manager, Machine Learning - Fraud Detection",
-      "company": "Stripe",
-      "location": "N/A",
-      "description": "&lt;h3&gt;&lt;strong&gt;About Stripe&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone&#39;s reach while doing the most important work of your career.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;About the team&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Risk Detection is focused on providing a delightful experience for our merchants and minimizing friction, while ensuring the safety of our users in the financial ecosystem. Whenever the Risk team takes action on an account, we work to notify Merchants and provide clear status on what’s happening, enable guided workflows for resolving their issues, and redefine our overall Risk processes to make them as smooth as possible for good merchants.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;We’re looking for an engineering leader to lead and grow a strong team of engineers, build relationships with customers internally and externally, and champion our vision of making Stripe’s risk management a feature that attracts and retains merchants, and becomes a product differentiator. This is an exciting opportunity to partner with teams across Stripe to build the best merchant experience, and contribute directly to Stripe’s growth.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;em&gt;Support the team in delivering a high level of technical quality and impact via APIs, user-facing experiences, services, and systems&lt;/em&gt;&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Recruit, hire, scale, and develop an amazing team of engineers&lt;/em&gt;&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Executing cross-functionally with leadership, product teams, infra teams &amp;amp; risk strategists&lt;/em&gt;&lt;/li&gt;\n&lt;li&gt;&lt;em&gt;Be actively involved in strategic direction and platform decisions that impact all of Stripe and Stripe customers&lt;/em&gt;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Who you are&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;We&#39;re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Minimum requirements&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;At least 3 years of engineering management experience&lt;/li&gt;\n&lt;li&gt;Prior experience as a Machine Learning Engineer or equivalent&amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Preferred qualifications&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;You have managed teams that can collaborate with product teams, respond rapidly to customer needs along with building technology and capabilities that are strategic and foundational in nature&lt;/li&gt;\n&lt;li&gt;Enjoy designing, measuring &amp;amp; improving user experience&lt;/li&gt;\n&lt;li&gt;You are empathetic to customer needs but visionary enough to not just deliver a faster horse&lt;/li&gt;\n&lt;li&gt;You are comfortable planning in quarters, and can set a vision for several years&lt;/li&gt;\n&lt;li&gt;You are comfortable working with geographically distributed teams and remote workers&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;",
-      "skills": [
-        "machine learning"
-      ],
-      "salary": "Not specified",
-      "experience": "Not specified",
-      "source": "Greenhouse",
-      "url": "https://stripe.com/jobs/search?gh_jid=8069506",
-      "matchScore": 25
-    },
-    {
       "title": "Machine Learning Engineer, Growth Platform",
       "company": "Stripe",
       "location": "San Francisco",
@@ -278,22 +281,6 @@
       "experience": "Not specified",
       "source": "Greenhouse",
       "url": "https://stripe.com/jobs/search?gh_jid=8224915",
-      "matchScore": 25
-    },
-    {
-      "title": "Machine Learning Engineer, Link",
-      "company": "Stripe",
-      "location": "New York City ",
-      "description": "&lt;h2&gt;Who we are&lt;/h2&gt;\n&lt;h3&gt;About Stripe&lt;/h3&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.&lt;/span&gt;&lt;/p&gt;\n&lt;h3&gt;About the team&lt;/h3&gt;\n&lt;p&gt;Link is a digital wallet designed for fast and secure online payments. It allows consumers to save and use their preferred payment methods across the Link network, helping them check out quickly and securely wherever Link is accepted.&lt;/p&gt;\n&lt;p&gt;The Link Fraud and Auth team works to make Link the most trusted and highest-performing way to pay. We protect consumers and merchants from fraud, abuse, and financial loss while maximizing authorization rates for good users. Our work spans consumer-facing experiences, payment infrastructure, and ML powered risk systems.&lt;/p&gt;\n&lt;p&gt;We manage fraud and financial risk across a growing range of novel Link features, including Link’s agentic wallet, stored balance, and LPMs. The team also owns Instant Bank Payments, a proprietary payment method built on ACH rails, offering merchants immediate confirmation while protecting them from bank-initiated returns. IBP is the heart of Link’s revenue engine, giving LFA engineers the opportunity to shape and scale one of Link’s most important products.&lt;/p&gt;\n&lt;h2&gt;What you’ll do&lt;/h2&gt;\n&lt;p&gt;As a machine learning engineer on Link Fraud and Auth, you’ll build and operate models and risk decisioning systems that protect Link while helping more legitimate payments succeed. You’ll work across the full machine learning lifecycle, from analyzing fraud patterns and identifying opportunities to building, deploying, monitoring, and improving models in production. You’ll use data to form hypotheses, make practical modeling choices, and define technical direction in partnership with Engineering, Product, and Data Science. Your work will directly influence Link’s fraud performance, authorization rates, and ability to expand into new products and payment experiences.&lt;/p&gt;\n&lt;h3&gt;Responsibilities&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Build, train, evaluate, deploy, and own machine learning models that detect fraud and abuse across Link.&lt;/li&gt;\n&lt;li&gt;Use large-scale datasets to investigate emerging threats, develop hypotheses, and identify opportunities to improve payment performance.&lt;/li&gt;\n&lt;li&gt;Develop pragmatic machine learning solutions, including tree-based models and other approaches suited to real-time risk decisioning.&lt;/li&gt;\n&lt;li&gt;Design data pipelines, features, evaluation methods, experiments, and monitoring systems that support reliable production models.&lt;/li&gt;\n&lt;li&gt;Build and improve risk decisioning systems that integrate with other parts of Stripe’s payments stack.&lt;/li&gt;\n&lt;li&gt;Own ambiguous problems from initial analysis and problem definition through technical design, implementation, launch, measurement, and iteration.&lt;/li&gt;\n&lt;li&gt;Collaborate with Engineering, Product, Data Science, and Risk partners across Stripe to turn model improvements into durable product outcomes.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Who you are&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.&lt;/span&gt;&lt;/p&gt;\n&lt;h3&gt;Minimum requirements&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;6+ years of industry experience building and shipping machine learning models in production.&lt;/li&gt;\n&lt;li&gt;Strong programming skills in Python and experience with common data and machine learning tools, such as SQL, Spark, and XGBoost.&lt;/li&gt;\n&lt;li&gt;Strong knowledge of production machine learning systems, including data pipelines, feature development, model evaluation, deployment, monitoring, and iteration.&lt;/li&gt;\n&lt;li&gt;Experience working with large and complex datasets and applying data analysis, statistics, and experimentation fundamentals.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to take an open-ended business problem, determine where machine learning can help, and own the solution through production.&lt;/li&gt;\n&lt;li&gt;Strong judgment in selecting practical modeling approaches and evaluating tradeoffs among model performance, system complexity, latency, and business impact.&lt;/li&gt;\n&lt;li&gt;Strong collaboration skills and the ability to work across teams and contribute to peers&#39; success.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Preferred qualifications&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience applying machine learning to fraud detection, risk modeling, payment authorization, identity, account security, or another adversarial domain.&lt;/li&gt;\n&lt;li&gt;Experience building real-time, low-latency machine learning or risk decisioning systems at scale.&lt;/li&gt;\n&lt;li&gt;Experience integrating models into production services and designing reliable systems around model outputs.&lt;/li&gt;\n&lt;li&gt;Experience with payments, fintech, digital wallets, or money movement.&lt;/li&gt;\n&lt;li&gt;Strong software engineering skills and experience designing solutions across the machine learning and product stack.&lt;/li&gt;\n&lt;/ul&gt;",
-      "skills": [
-        "python",
-        "sql",
-        "machine learning"
-      ],
-      "salary": "Not specified",
-      "experience": "Not specified",
-      "source": "Greenhouse",
-      "url": "https://stripe.com/jobs/search?gh_jid=8197886",
       "matchScore": 25
     },
     {
@@ -428,18 +415,10 @@
       "matchScore": 25
     },
     {
-      "title": "Bioprocess Data Engineer",
-      "company": "MicroHarvest",
-      "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/microharvest/bioprocess-data-engineer-hamburg-366232",
-      "source": "Arbeitnow",
-      "matchScore": 20
-    },
-    {
-      "title": "Market Data Analyst",
-      "company": "Cognitive Credit",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cognitive-credit/market-data-analyst-london-144384",
+      "title": "Junior Data Engineer – London, Glasgow",
+      "company": "Mthreerecruitingportal",
+      "location": "",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mthreerecruitingportal/junior-data-engineer-london-glasgow-276622",
       "source": "Arbeitnow",
       "matchScore": 20
     },
@@ -456,7 +435,7 @@
     {
       "title": "Analytics Engineer",
       "company": "Stripe",
-      "location": "New York",
+      "location": "New York or San Francisco",
       "description": "&lt;h2&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/h2&gt;\n&lt;h3&gt;&lt;strong&gt;About Privy&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Our mission is to make privacy and user ownership the default online. We build simple, flexible developer tooling that make it easy to build products that put users first. By leveraging modern cryptography, we shift the status quo around digital ownership and protect the accounts and assets of millions of users.&lt;/p&gt;\n&lt;p&gt;Learn more about Privy:&lt;a href=&quot;https://privy.io/blog/announcing-our-acquisition-by-stripe&quot;&gt; Privy and Stripe: Bringing crypto to everyone&lt;/a&gt;&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;About the Team&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Data at Privy is not just about running queries or building reports. We transform messy, high-volume data into scalable systems and clear insights that guide product decisions and business strategy. We design pipelines that are resilient, models that are intuitive, and tools that make data accessible and trustworthy for everyone across the company. We believe in clean abstractions, transparency, and sharing our work so teammates can build on top of it. We push each other to ask sharper questions, test bold ideas, and follow the signal in the data so we can shape better products and empower our customers.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;In this role you’ll partner deeply with product, engineering, and GTM teams across Privy to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. You’ll work daily with partners across the Privy business to extract insights and build pipelines from the rich and complex Privy data set which is a unique combination of SaaS and blockchain data. You’ll build data products, metrics, scalable data pipelines, dashboards and reports to inform and run the business. You’ll deliver actionable business recommendations through analyses and data storytelling while also providing data infrastructure that allows users and stakeholders to self serve their own analyses.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Who you are&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years in an analytics engineering or data analyst role, preferably in a SaaS or developer tools environment.&lt;/li&gt;\n&lt;li&gt;Proficiency in SQL and data modeling techniques.&lt;/li&gt;\n&lt;li&gt;Experience with ETL processes and tools (e.g., Snowflake/Databricks, dbt, or similar).&lt;/li&gt;\n&lt;li&gt;Familiarity with analytics tools like Looker, Tableau, or similar BI platforms.&lt;/li&gt;\n&lt;li&gt;Familiarity with AI native tooling (e.g. claude code, codex, MCPs)&lt;/li&gt;\n&lt;li&gt;Experience with blockchain and/or payments transaction data and an understanding of common pitfalls when interacting with transactional data&lt;/li&gt;\n&lt;li&gt;Ability to translate business requirements into analytical solutions.&lt;/li&gt;\n&lt;li&gt;Comfortable working with cross-functional teams, presenting technical insights to non-technical stakeholders.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Preferred qualifications&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience in an API-based business and in payments, fintech, or crypto.&lt;/li&gt;\n&lt;li&gt;Experience directly supporting Product and Engineering teams as an embedded data analyst&lt;/li&gt;\n&lt;li&gt;Experience in launching new products in fast-paced, scaling environments.&lt;/li&gt;\n&lt;li&gt;Experience with data governance and ensuring data quality at scale.&lt;/li&gt;\n&lt;/ul&gt;",
       "skills": [
         "sql",
@@ -465,7 +444,7 @@
       "salary": "Not specified",
       "experience": "Not specified",
       "source": "Greenhouse",
-      "url": "https://stripe.com/jobs/search?gh_jid=8415333",
+      "url": "https://stripe.com/jobs/search?gh_jid=8430938",
       "matchScore": 20
     },
     {
@@ -486,7 +465,7 @@
     {
       "title": "Data Analyst, Intern",
       "company": "Stripe",
-      "location": "Toronto",
+      "location": "New York, Seattle, South San Francisco HQ",
       "description": "&lt;h2&gt;Who we are&lt;/h2&gt;\n&lt;h3&gt;About Stripe&lt;/h3&gt;\n&lt;p&gt;Stripe is a technology company focused on improving the conditions for economic growth and prosperity. We build programmable financial infrastructure, rethinking from first principles how financial services should work, to make it easier and cheaper for any business to start and scale. More than 10 million &lt;a href=&quot;https://stripe.com/customers&quot;&gt;businesses&lt;/a&gt; build on Stripe, spanning the economic frontier—from solo founders to established enterprises—united by a practical focus on growth. The most ambitious companies in the world use Stripe as core infrastructure to grow faster. They process trillions of dollars a year on Stripe, equivalent to around 1.6% of global GDP. While economic growth makes everyone better off, open markets also enable greater variety. When any business can easily serve a global customer base, the quality and diversity of products in the world increase, and craft and creativity are unleashed into the smallest niches. Our own growth is wholly contingent on the success of the businesses building on Stripe. We therefore invest back into our technology at an unusual rate. We make &lt;a href=&quot;https://stripe.com/roadmap&quot;&gt;upgrades to our products&lt;/a&gt; every single day to deliver compounding gains to our customers. We maintain some of the most &lt;a href=&quot;https://status.stripe.com/&quot;&gt;reliable APIs&lt;/a&gt; on the internet. We build entirely new &lt;a href=&quot;https://tempo.xyz/&quot;&gt;pieces&lt;/a&gt; of &lt;a href=&quot;https://mpp.dev/&quot;&gt;financial&lt;/a&gt; &lt;a href=&quot;https://joinopenstandard.com/&quot;&gt;infrastructure&lt;/a&gt; to enable new ideas. And our significant advances in &lt;a href=&quot;https://stripe.com/radar&quot;&gt;risk and fraud&lt;/a&gt; infrastructure over many years are making the internet economy safer and more accessible.&lt;/p&gt;\n&lt;p&gt;Though people at Stripe don’t tend to take themselves seriously, Stripe is a fairly serious place: our customers are depending on us for their livelihoods. We admire ambition, intensity, curiosity, humility, and rigor. The most effective people become knowledgeable about many domains besides their own. Any company is an applied exercise in understanding some aspect of society or the market. In working with so many (especially the new and innovative ones), we think that Stripe is one of the very best places to learn about how the world works.&lt;/p&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;About the team&lt;/h3&gt;\n&lt;p&gt;Data Science at Stripe is a vibrant community where data analysts and data scientists learn and grow together. You&#39;ll work with some of the most fundamental data at Stripe, and use that data to help drive company-wide initiatives. We have a variety of Data Analytics roles and teams across Stripe and will seek to align you to the most relevant team based on your background.&lt;/p&gt;\n&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;\n&lt;h2&gt;What you’ll do&lt;/h2&gt;\n&lt;p&gt;As an intern at Stripe you’ll work on projects across our stack that directly impact the way millions of businesses operate. You’ll own problems end to end with the support of your manager and teammates. It’s an opportunity to work alongside some of the most creative and technically rigorous data analysts and scientists in the industry. You&#39;ll partner deeply with teams across Stripe to ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly. You&#39;ll work closely with partners to extract insights from the rich and complex data at Stripe. You&#39;ll build metrics, scalable data pipelines, dashboards, and reports to inform and run the business. You&#39;ll deliver actionable business recommendations through analyses and data storytelling.&lt;/p&gt;\n&lt;p&gt;Our internship program is competitive and the expectations are high.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;h3&gt;Responsibilities&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Analyze data and running experiments to drive impact&lt;/li&gt;\n&lt;li&gt;Ensure that our users, our products, and our business have the models, data products, and insights needed to make decisions and grow responsibly&lt;/li&gt;\n&lt;li&gt;Create metrics, reports, and dashboards to inform and run the business&lt;/li&gt;\n&lt;li&gt;Extend Stripe’s metrics semantic layer&lt;/li&gt;\n&lt;li&gt;Build new data assets and improve existing data assets to support decision-making, products, and business processes&lt;/li&gt;\n&lt;li&gt;Assess the impact of decisions, product launches, and product improvements using business analytics and A/B testing&lt;/li&gt;\n&lt;li&gt;Learn quickly by asking great questions, finding how to work with your mentor and teammates effectively, and communicating the status of your work clearly&lt;/li&gt;\n&lt;li&gt;Present your work to the Data Science team, partner teams, and fellow interns&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;\n&lt;h2&gt;Who you are&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;Ambitious builder: You’re energized by building solutions without clear precedent and solving problems with far-reaching consequences. Successful Stripes are deeply curious, and prefer the joy of discovery to the comfort of certainty.&lt;/li&gt;\n&lt;li&gt;Rigorous thinker: You appreciate that things worth doing are rarely simple. You enjoy working on problems that have never been tackled before.&lt;/li&gt;\n&lt;li&gt;Adaptable problem solver: You adapt quickly and treat obstacles as opportunities. At Stripe we embrace kindness while encouraging Stripes to take measured risks and act boldly, even in the absence of consensus.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;Minimum requirements&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Enrolled in a quantitative &lt;strong&gt;&lt;em&gt;Bachelor’s or Master&#39;s degree program&lt;/em&gt;&lt;/strong&gt; (e.g. Data Analytics, Statistics, Economics, Mathematics, etc.) with the expectation of graduating in December 2027 or spring/summer 2028&lt;/li&gt;\n&lt;li&gt;Experience with SQL&lt;/li&gt;\n&lt;li&gt;Proficiency with AI tools to accelerate model development, analysis, and coding&lt;/li&gt;\n&lt;li&gt;Experience communicating and collaborating with multidisciplinary stakeholders in a team environment&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&amp;nbsp;&lt;/h3&gt;\n&lt;h3&gt;Preferred qualifications&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience writing and debugging data pipelines&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to evaluate and receive feedback from mentors, peers, and stakeholders via experience from previous internships or other multi-person projects&lt;/li&gt;\n&lt;li&gt;Ability to learn new systems and form an understanding of those systems, through independent research and working with a mentor and subject matter experts&lt;/li&gt;\n&lt;/ul&gt;",
       "skills": [
         "sql"
@@ -494,7 +473,7 @@
       "salary": "Not specified",
       "experience": "Not specified",
       "source": "Greenhouse",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194287",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194291",
       "matchScore": 20
     },
     {
@@ -588,21 +567,6 @@
       "matchScore": 20
     },
     {
-      "title": "Senior Machine Learning Engineer",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;span&gt;&lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt;&lt;/span&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions&lt;/p&gt;&lt;/div&gt;&lt;p&gt;The ML &amp;amp; Discovery team in Consumer Growth builds the machine learning systems that help millions of customers discover what to trade and engage with next across crypto, equities, derivatives, and prediction markets. Our models and platforms power personalized feed and asset ranking, intelligent notification orchestration, and LLM-driven market insights across the Coinbase app. As a Senior Machine Learning Engineer (L5) you will own end-to-end initiatives across the ML lifecycle, from problem formulation, feature engineering, and modeling to production serving and online A/B experimentation. Partnering closely with Product, Data Science, and Engineering in a high-velocity, data-driven environment, you will shape our team&#39;s roadmap, raise our engineering quality bar, and use AI-native workflows to deliver measurable business impact.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll do:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own end-to-end machine learning initiatives from problem formulation and offline evaluation to production deployment and online A/B testing, driving measurable lifts in user engagement, retention, and trading activity.&lt;/li&gt;\n&lt;li&gt;Build and iterate on multi-stage recommendation, retrieval, and contextual bandit models that serve personalized experiences to millions of users across crypto, equities, derivatives, and prediction markets.&lt;/li&gt;\n&lt;li&gt;Design intelligent notification orchestration, candidate ranking, and targeting systems that match users with timely, high-value alerts while avoiding fatigue and improving user experience.&lt;/li&gt;\n&lt;li&gt;Develop production LLM pipelines, grounding workflows, and automated evaluation loops that generate accurate, real-time market insights and personalized financial content.&lt;/li&gt;\n&lt;li&gt;Architect resilient, low-latency model serving services and real-time feature pipelines, eliminating technical debt, leading incident response, and raising our operational reliability bar.&lt;/li&gt;\n&lt;li&gt;Partner with Product, Data Science, and Engineering to shape the team roadmap, mentor L3-L4 engineers, and build AI-native workflows and automation that multiply team velocity.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of experience in machine learning engineering and software development, with a track record of shipping production ML systems that move customer and business metrics.&lt;/li&gt;\n&lt;li&gt;Proven track record in one or more relevant domains: recommendation systems, multi-stage ranking and retrieval, contextual bandits, notification targeting, or production LLM applications.&lt;/li&gt;\n&lt;li&gt;Strong software engineering and data skills in a backend language like Python or Go, with hands-on proficiency in modern ML and data stacks (such as PyTorch, GBDTs, Spark/Databricks, Ray, Kafka, and/or Tecton).&lt;/li&gt;\n&lt;li&gt;Deep practical knowledge of offline model evaluation, training-serving skew mitigation, and design/interpretation of online A/B experiments tied to business metrics.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to drive complex projects end-to-end, make pragmatic architectural trade-offs, and mentor junior engineers.&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;&amp;nbsp;&lt;/em&gt;P77866&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;#LI-Remote&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong&gt;Pay Transparency Notice:&lt;/strong&gt;&lt;strong&gt;&lt;em&gt; &lt;/em&gt;&lt;/strong&gt;Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Annual base salary range (excluding equity and bonus):&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$213,750&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$225,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;ul&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;strong&gt;&lt;em&gt;Application Limit: &lt;/em&gt;&lt;/strong&gt;Candidates may submit a maximum of 3 applications within a 6-month period.&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Equal Opportunity Employer: &lt;/strong&gt;Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;US Applicants: &lt;/strong&gt;View&lt;a href=&quot;https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf&quot;&gt; Employee Rights&lt;/a&gt;,&lt;a href=&quot;https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf&quot;&gt; Know Your Rights&lt;/a&gt;, and&lt;a href=&quot;https://static-assets.coinbase.com/e-verify.pdf&quot;&gt; E-Verify&lt;/a&gt; Notice of Participation.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Accommodations: &lt;/strong&gt;If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com.&amp;nbsp;Need screen reading technology?&lt;a href=&quot;https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn&quot;&gt; Click here&lt;/a&gt; to download a free compatible screen reader and view the&lt;a href=&quot;http://www.chromevox.com/tutorial/&quot;&gt;&lt;strong&gt; &lt;/strong&gt;tutorial&lt;/a&gt;.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Data Privacy &amp;amp; Arbitration: &lt;/strong&gt;By submitting your application, you agree to our&lt;a href=&quot;https://www.coinbase.com/legal/applicant_privacy_notice&quot;&gt; Candidate Privacy Notice&lt;/a&gt;. US applicants: By submitting your application, you agree to&lt;a href=&quot;https://www.coinbase.com/legal/application-arbitration-agreement&quot;&gt; Arbitration of Disputes&lt;/a&gt;.&lt;br&gt;&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;",
-      "skills": [
-        "python",
-        "machine learning"
-      ],
-      "salary": "Not specified",
-      "experience": "Not specified",
-      "source": "Greenhouse",
-      "url": "https://www.coinbase.com/careers/positions/8347602?gh_jid=8347602",
-      "matchScore": 15
-    },
-    {
       "title": "Senior Machine Learning Engineer, CX ",
       "company": "Coinbase",
       "location": "Remote - USA",
@@ -679,258 +643,282 @@
       "matchScore": 10
     },
     {
-      "title": "Consultant – Processes, Collaboration & AI",
-      "company": "XALT Business Consulting GmbH",
+      "title": "Lead AI Engineer (m/w/d) – Remote",
+      "company": "MAIA",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-326051",
+      "source": "Arbeitnow",
+      "matchScore": 5
+    },
+    {
+      "title": "(Senior) AI Engineer (m/f/d) – Remote",
+      "company": "MAIA",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-356875",
+      "source": "Arbeitnow",
+      "matchScore": 5
+    },
+    {
+      "title": "Lead AI Engineer (m/w/d)",
+      "company": "MAIA",
+      "location": "Leipzig",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-leipzig-70064",
+      "source": "Arbeitnow",
+      "matchScore": 5
+    },
+    {
+      "title": "(Senior) AI Engineer (m/w/d)",
+      "company": "MAIA",
+      "location": "Leipzig",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-leipzig-219991",
+      "source": "Arbeitnow",
+      "matchScore": 5
+    },
+    {
+      "title": "Senior Machine Learning Engineer – Robotics/Swarming (All Genders)",
+      "company": "Skdse",
+      "location": "Munich, Bavaria",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-machine-learning-engineer-robotics-swarming-all-genders-munich-bavaria-99686",
+      "source": "Arbeitnow",
+      "matchScore": 5
+    },
+    {
+      "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
+      "company": "MAIA",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-387706",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+      "company": "MAIA",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-371385",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Senior DevOps / Platform Engineer – AI Infrastructure (m/w/d)",
+      "company": "MAIA",
+      "location": "Leipzig",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-devops-platform-engineer-ai-infrastructure-leipzig-413165",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "(Senior) Product Engineer – AI (m/w/d)",
+      "company": "MAIA",
+      "location": "Leipzig",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-leipzig-59606",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "(Senior) Software Engineer – AI (m/w/d)",
+      "company": "MAIA",
+      "location": "Leipzig",
+      "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-leipzig-82389",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Trainee Finanzberatung / Junior Finanzberater",
+      "company": "Bendl Investment GmbH",
+      "location": "Erding",
+      "url": "https://www.arbeitnow.com/jobs/companies/bendl-investment-gmbh/trainee-finanzberatung-junior-finanzberater-erding-192142",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Talent Acquisition Specialist - Operations & Supply Chain (m(w/d)",
+      "company": "visionm GmbH",
+      "location": "Giessen",
+      "url": "https://www.arbeitnow.com/jobs/companies/visionm-gmbh/talent-acquisition-specialist-operations-supply-chain-mw-d-giessen-372042",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Performance Marketing Manager – Paid Social (all genders)",
+      "company": "adslab GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/adslab-gmbh/performance-marketing-manager-paid-social-all-genders-berlin-355970",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Staff Engineer, Behavioral Data & Experimentation Platform, Intelligent Platforms (all genders)",
+      "company": "hellofresh",
+      "location": "Berlin, Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/staff-engineer-behavioral-data-experimentation-platform-intelligent-platforms-all-genders-berlin-berlin-75647",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Senior AI Creative Designer (all genders)",
+      "company": "Holidu",
       "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/xalt-business-consulting-gmbh/consultant-processes-collaboration-ai-munich-20923",
+      "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-ai-creative-designer-all-genders-munich-23359",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior / Principal Consultant – Developer Platforms & AI Agents",
-      "company": "XALT Business Consulting GmbH",
+      "title": "Senior Designer, AI & Motion (all genders)",
+      "company": "Holidu",
       "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/xalt-business-consulting-gmbh/senior-principal-consultant-developer-platforms-ai-agents-munich-86102",
+      "url": "https://www.arbeitnow.com/jobs/companies/holidu/senior-designer-ai-motion-all-genders-munich-455376",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Praktikum Künstliche Intelligenz & Automatisierung | AI Innovation",
-      "company": "Labrigart.design | Shopify Agentur",
-      "location": "Biberach",
-      "url": "https://www.arbeitnow.com/jobs/companies/labrigartdesign-shopify-agentur/praktikum-kunstliche-intelligenz-automatisierung-ai-innovation-biberach-347996",
+      "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+      "company": "Clickhouse",
+      "location": "Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/clickhouse/senior-software-engineer-data-warehousing-transformation-ecosystem-berlin-139810",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Clinical Science Liaison Manager (m/w/d)",
-      "company": "Medical Magnesium GmbH",
-      "location": "Aachen",
-      "url": "https://www.arbeitnow.com/jobs/companies/medical-magnesium-gmbh/clinical-science-liaison-manager-aachen-147990",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Area Manager Retail (all Genders) Schuhe",
-      "company": "FLÄCHENHELDEN KG",
+      "title": "Trainee Influencer Marketing",
+      "company": "NET TALENTS GmbH",
       "location": "Hamburg",
-      "url": "https://www.arbeitnow.com/jobs/companies/flachenhelden-kg/area-manager-retail-all-genders-schuhe-hamburg-357673",
+      "url": "https://www.arbeitnow.com/jobs/companies/net-talents-gmbh/trainee-influencer-marketing-hamburg-245757",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior Data Insights Consultant",
-      "company": "Map",
+      "title": "Kundenservice Inbound & Backoffice (m/w/d) - Photovoltaik und Solar 100% HomeOffice",
+      "company": "hey contact heroes GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/kundenservice-inbound-backoffice-photovoltaik-und-solar-100-homeoffice-berlin-154500",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Senior AI/KI DevOps Engineer in Kundenprojekten (w/m/d)",
+      "company": "KENBUN IT AG",
+      "location": "Karlsruhe",
+      "url": "https://www.arbeitnow.com/jobs/companies/kenbun-it-ag/senior-ai-ki-devops-engineer-in-kundenprojekten-karlsruhe-112574",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "AI Requirements Gathering - Contract Role",
+      "company": "Project Blackbook",
       "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/map/senior-data-insights-consultant-london-85079",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/project-blackbook/ai-requirements-gathering-contract-role-london-434917",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "AI Product Director",
-      "company": "Map",
+      "title": "Talent Acquisition Lead - AI",
+      "company": "Wearemove",
       "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/map/ai-product-director-london-36807",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wearemove/talent-acquisition-lead-ai-london-221981",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Research Scientist / Engineer – Reinforcement Learning Infrastructure",
-      "company": "Lumaai",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lumaai/research-scientist-engineer-reinforcement-learning-infrastructure-london-150364",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Fundraiser (Part-Time, 18 hours per week)",
-      "company": "Friends For Life Bedford",
-      "location": "Bedford",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/friends-for-life-bedford/fundraiser-part-time-18-hours-per-week-bedford-136171",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Engineer, Data Infrastructure",
-      "company": "Flagshippioneeringinc",
-      "location": "Cambridge",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/flagshippioneeringinc/senior-engineer-data-infrastructure-cambridge-43372",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Financial Analyst",
-      "company": "Tala (We are Tala Ltd)",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/tala-we-are-tala-ltd/senior-financial-analyst-london-112904",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Client Success Information Analyst",
-      "company": "Cognitive Credit",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cognitive-credit/client-success-information-analyst-london-10280",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Business Support Lead & Data Protection Officer",
-      "company": "Step into Learning",
-      "location": "Launceston",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/step-into-learning/business-support-lead-data-protection-officer-launceston-138956",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Stagiaire communication (H/F)",
-      "company": "GROUPE NADIA",
-      "location": "Cholet",
-      "url": "https://www.arbeitnow.fr/jobs/companies/groupe-nadia/stagiaire-communication-h-f-cholet-173644",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior/Staff Data Engineer (x/f/m)",
-      "company": "Doctolib",
+      "title": "Engineering Manager, Serverless Containers",
+      "company": "Mistral.ai",
       "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/senior-staff-data-engineer-levallois-perret-203374",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/engineering-manager-serverless-containers-paris-210638",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Stage 6 mois - Assistant(e) Méthodes Industrielles & Maintenance",
-      "company": "Groupe ABYSSE",
-      "location": "La Rochelle",
-      "url": "https://www.arbeitnow.fr/jobs/companies/groupe-abysse/stage-6-mois-assistante-methodes-industrielles-maintenance-la-rochelle-495164",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Global Head of AI Deployment & Partner Delivery (Paris)",
-      "company": "Dust",
+      "title": "Director of rewards, data & analytics",
+      "company": "Backmarket",
       "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/dust/global-head-of-ai-deployment-partner-delivery-paris-131906",
+      "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/director-of-rewards-data-analytics-paris-426240",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior Software Engineer - Python/MongoDB",
-      "company": "Canonical_Managed_Posts",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-software-engineer-python-mongodb-paris-437105",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Software Engineer - Python/Golang - Kubernetes",
-      "company": "Canonical_Managed_Posts",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-software-engineer-python-golang-kubernetes-paris-396590",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Sales Operations Analyst",
-      "company": "Canonical_Managed_Posts",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-sales-operations-analyst-paris-78277",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Communications Manager - Analyst Relations",
-      "company": "Canonical_Managed_Posts",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-communications-manager-analyst-relations-paris-450640",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Graduate Talent Scientist",
-      "company": "Canonical_Managed_Posts",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/graduate-talent-scientist-paris-424266",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Business Development Director – Supply Chain Center of Excellence (CoE)",
-      "company": "Cognite",
-      "location": "",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cognite/business-development-director-supply-chain-center-of-excellence-coe-26192",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Business Analyst – Insurance (SYRIUS)",
-      "company": "PROSTAFF Schweiz GmbH",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-business-analyst-insurance-syrius-zurich-423838",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Lead Enterprise AI Architect",
-      "company": "PROSTAFF Schweiz GmbH",
+      "title": "Billing & Customer Data Manager (m/w/d) 80-100 %",
+      "company": "Elis (Suisse) AG",
       "location": "Bern",
-      "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/lead-enterprise-ai-architect-bern-160948",
+      "url": "https://www.arbeitnow.ch/jobs/companies/elis-suisse-ag/billing-customer-data-manager-80-100-bern-115128",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Afstudeeropdracht HBO – Digitale Bouwplaats & AI",
-      "company": "RECO",
-      "location": "Koudekerk aan den Rijn",
-      "url": "https://www.arbeitnow.nl/jobs/companies/reco/afstudeeropdracht-hbo-digitale-bouwplaats-ai-koudekerk-aan-den-rijn-387806",
+      "title": "Group Retail Controller (m/f/x)",
+      "company": "Work In Progress Textilhandels GmbH",
+      "location": "Basel",
+      "url": "https://www.arbeitnow.ch/jobs/companies/work-in-progress-textilhandels-gmbh/group-retail-controller-basel-133694",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "AI GTM Engineer (RevOps)",
-      "company": "Chainels",
-      "location": "Rotterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/chainels/ai-gtm-engineer-revops-rotterdam-99287",
+      "title": "Financial Analyst",
+      "company": "Hyperscale Power",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/hyperscale-power/financial-analyst-zurich-368719",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Data Academy",
-      "company": "Valcon",
-      "location": "Utrecht",
-      "url": "https://www.arbeitnow.nl/jobs/companies/valcon/data-academy-utrecht-111984",
+      "title": "Business Analyst Processes and Data",
+      "company": "SwissPeak Partners GmbH",
+      "location": "Zurich, Zürich, Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-processes-and-data-zurich-70681",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior Data Engineer",
-      "company": "Thermeleon B.V.",
-      "location": "Rotterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/thermeleon-bv/senior-data-engineer-rotterdam-308115",
+      "title": "Audit & Internal Controls AI Research Contributor",
+      "company": "Jobgether",
+      "location": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/audit-internal-controls-ai-research-contributor-switzerland-357307",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "BI & Data Management Lead",
-      "company": "Jumbo",
-      "location": "Zaandam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/jumbo/bi-data-management-lead-zaandam-367472",
+      "title": "AI Research Lab Co-Founder / CTO",
+      "company": "Jobgether",
+      "location": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-research-lab-co-founder-cto-switzerland-250797",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Werkstudent AI innovatie bij Van Draeckeburgh",
-      "company": "Van Draeckeburgh",
-      "location": "Bilthoven",
-      "url": "https://www.arbeitnow.nl/jobs/companies/van-draeckeburgh/werkstudent-ai-innovatie-bij-van-draeckeburgh-bilthoven-80819",
+      "title": "AI Infrastructure & Platform Operations Engineer",
+      "company": "Jobgether",
+      "location": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/jobgether/ai-infrastructure-platform-operations-engineer-switzerland-27761",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Nail Technician | Nail Stylist | Nagel Styliste",
-      "company": "Ezoncs Beauty Salon Amsterdam",
+      "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+      "company": "databricks",
       "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/ezoncs-beauty-salon-amsterdam/nail-technician-nail-stylist-nagel-styliste-amsterdam-291848",
+      "url": "https://www.arbeitnow.nl/jobs/companies/databricks/senior-solutions-architect-edw-enterprise-data-warehouse-migrations-amsterdam-281071",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Research Stagiair",
+      "company": "wppmedia",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wppmedia/research-stagiair-amsterdam-335761",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Data & Tech Specialist",
+      "company": "wppmedia",
+      "location": "Eindhoven",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wppmedia/data-tech-specialist-eindhoven-243434",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Benelux (Senior) Risk and Controls Analyst",
+      "company": "wppmedia",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/wppmedia/benelux-senior-risk-and-controls-analyst-amsterdam-423279",
       "source": "Arbeitnow",
       "matchScore": 0
     },
@@ -962,6 +950,19 @@
       "salary": "Not specified",
       "experience": "Not specified",
       "source": "RemoteOK",
+      "matchScore": 0
+    },
+    {
+      "title": "Full-Stack Developer",
+      "company": "Fluence International, Inc.",
+      "location": "Worldwide",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "salary": "$3.5k–$5k/month",
+      "experience": "Not specified",
+      "fitScore": 80,
+      "category": "Remote",
+      "isNew": true,
+      "source": "Remotive",
       "matchScore": 0
     },
     {
@@ -1132,21 +1133,8 @@
       "isNew": true,
       "source": "Remotive",
       "matchScore": 0
-    },
-    {
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "salary": "$3.5k–$5k/month",
-      "experience": "Not specified",
-      "fitScore": 80,
-      "category": "Remote",
-      "isNew": true,
-      "source": "Remotive",
-      "matchScore": 0
     }
   ],
   "totalJobs": 96,
-  "lastUpdated": "2026-11-30T08:50:35.930848+00:00"
+  "lastUpdated": "2026-12-01T16:26:31.781859+00:00"
 }
