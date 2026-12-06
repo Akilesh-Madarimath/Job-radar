@@ -1,14 +1,6 @@
 {
   "jobs": [
     {
-      "title": "Applied Data Scientist - Agentic AI Squad",
-      "company": "Nory",
-      "location": "UK - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nory/remote-applied-data-scientist-agentic-ai-squad-60140",
-      "source": "Arbeitnow",
-      "matchScore": 40
-    },
-    {
       "title": "Finance and Strategy Data Analyst",
       "company": "Stripe",
       "location": "Bengaluru",
@@ -48,6 +40,23 @@
       "experience": "Not specified",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8031260?gh_jid=8031260",
+      "matchScore": 35
+    },
+    {
+      "title": "Senior Machine Learning Engineer",
+      "company": "Coinbase",
+      "location": "Remote - India",
+      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;The CX Intelligence team is part of Coinbase’s Enterprise Applications and Architecture org and builds the customer-facing and internal CX experiences that connect the Help Center, chatbots (CBCB), and agent workflows. The team owns the multi-agent platform which powers coinbase chat, Help Center and agent tooling surfaces, partnering closely with Conversation Design, CX, and other Engg teams to deliver secure, compliant, and scalable AI-powered support. Our work provides the trusted and accurate automated and agent-assisted experiences—helping customers get answers faster while enabling human agents to resolve cases more effectively.&lt;br&gt;&lt;br&gt;We are hiring an IC5 Machine Learning Engineer to drive the evolution of our conversational ecosystem by building a seamless hybrid vendor-internal chatbot experience. You will lead the design and implementation of a sophisticated unified orchestration layer that coordinates interactions between vendor AI, internal multi-agent systems, and human participants. This role is pivotal in managing complex state transitions, context sharing, and intent routing across a distributed environment. You’ll thrive here if you enjoy high ownership, architecting complex hand-off logic between disparate LLM frameworks, and building reliable AI-enabled products that are fast, measurable, and scalable.&lt;/p&gt;\n&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;&lt;strong&gt;What you&#39;ll do:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Architect and deploy the orchestration layer that manages state transitions, context sharing, and intent routing across vendor and internal LLM frameworks in a distributed conversational environment.&lt;/li&gt;\n&lt;li&gt;Build production-grade Python services that bridge advanced ML/AI research with reliable, measurable customer-facing products.&lt;/li&gt;\n&lt;li&gt;Lead end-to-end project execution for complex ML initiatives, managing priorities, technical trade-offs, and cross-functional dependencies from design through delivery.&lt;/li&gt;\n&lt;li&gt;Establish best practices for system design, coding standards, and AI/ML development workflows across the team.&lt;/li&gt;\n&lt;li&gt;Mentor engineers on architectural integrity and modern AI/ML patterns, raising the technical bar for the broader team.&lt;/li&gt;\n&lt;li&gt;Conduct design reviews to ensure every feature meets Coinbase&#39;s standards for security, scalability, and performance.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p class=&quot;mb-2 whitespace-pre-wrap&quot;&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of professional experience in machine learning and software engineering, with a track record of shipping production-grade ML services at scale.&lt;/li&gt;\n&lt;li&gt;Hands-on expertise building with modern AI architectures (LLMs, deep learning) and the generative AI ecosystem, including frameworks such as LangGraph, LangSmith, Google ADK, Vertex AI, or AWS Bedrock.&lt;/li&gt;\n&lt;li&gt;Deep proficiency in Python with demonstrated ability to write clean, maintainable, highly-tested production code.&lt;/li&gt;\n&lt;li&gt;Specialized knowledge in at least one domain: NLP, information retrieval, computer vision, or advanced statistical modeling.&lt;/li&gt;\n&lt;li&gt;Proven ability to write technical design documents and present ML system architectures to cross-functional stakeholders, translating complex technical concepts for non-technical audiences.&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;li&gt;Demonstrates the ability to responsibly use generative AI tools and copilots (e.g., LibreChat, Gemini, Glean) in daily workflows, continuously learn as tools evolve, and apply human‑in‑the‑loop practices to deliver business‑ready outputs and drive measurable improvements in efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong&gt;Pay Transparency Notice:&lt;/strong&gt; The target annual &lt;strong&gt;base&lt;/strong&gt; salary for this position can range as detailed below. Total compensation may&lt;strong&gt; &lt;/strong&gt;also include equity and bonus eligibility and benefits (including medical, dental, and vision).&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Annual base salary range (excluding equity and bonus):&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;₹6,612,600&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;₹6,612,600 INR&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;ul&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;strong&gt;&lt;em&gt;Application Limit: &lt;/em&gt;&lt;/strong&gt;Candidates may submit a maximum of 3 applications within a 6-month period.&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Equal Opportunity Employer: &lt;/strong&gt;Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;US Applicants: &lt;/strong&gt;View&lt;a href=&quot;https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf&quot;&gt; Employee Rights&lt;/a&gt;,&lt;a href=&quot;https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf&quot;&gt; Know Your Rights&lt;/a&gt;, and&lt;a href=&quot;https://static-assets.coinbase.com/e-verify.pdf&quot;&gt; E-Verify&lt;/a&gt; Notice of Participation.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Accommodations: &lt;/strong&gt;If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com.&amp;nbsp;Need screen reading technology?&lt;a href=&quot;https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn&quot;&gt; Click here&lt;/a&gt; to download a free compatible screen reader and view the&lt;a href=&quot;http://www.chromevox.com/tutorial/&quot;&gt;&lt;strong&gt; &lt;/strong&gt;tutorial&lt;/a&gt;.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Data Privacy &amp;amp; Arbitration: &lt;/strong&gt;By submitting your application, you agree to our&lt;a href=&quot;https://www.coinbase.com/legal/applicant_privacy_notice&quot;&gt; Candidate Privacy Notice&lt;/a&gt;. US applicants: By submitting your application, you agree to&lt;a href=&quot;https://www.coinbase.com/legal/application-arbitration-agreement&quot;&gt; Arbitration of Disputes&lt;/a&gt;.&lt;br&gt;&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;",
+      "skills": [
+        "python",
+        "machine learning",
+        "deep learning",
+        "nlp"
+      ],
+      "salary": "Not specified",
+      "experience": "Not specified",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/7739592?gh_jid=7739592",
       "matchScore": 35
     },
     {
@@ -100,6 +109,22 @@
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/7891045?gh_jid=7891045",
       "matchScore": 35
+    },
+    {
+      "title": "Actuarial Data Scientist (Portuguese markets)",
+      "company": "Akur8",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/akur8/actuarial-data-scientist-portuguese-markets-paris-217752",
+      "source": "Arbeitnow",
+      "matchScore": 30
+    },
+    {
+      "title": "Data Scientist Fund Business",
+      "company": "coni+partner AG",
+      "location": "Zürich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/data-scientist-fund-business-zurich-184239",
+      "source": "Arbeitnow",
+      "matchScore": 30
     },
     {
       "title": "AMER Data Analyst - Sales Strategy and Operations",
@@ -210,26 +235,10 @@
       "matchScore": 30
     },
     {
-      "title": "Machine Learning Engineer Intern - Radar Processing",
-      "company": "Signal Processing Engineer (RF Processing & Analytics)",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/machine-learning-engineer-intern-radar-processing-paris-126975",
-      "source": "Arbeitnow",
-      "matchScore": 25
-    },
-    {
-      "title": "Machine Learning Engineer Intern - Agentic Drones",
-      "company": "Signal Processing Engineer (RF Processing & Analytics)",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/machine-learning-engineer-intern-agentic-drones-paris-191335",
-      "source": "Arbeitnow",
-      "matchScore": 25
-    },
-    {
-      "title": "AI Engineer",
-      "company": "Manychat",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/manychat/ai-engineer-amsterdam-netherlands-290954",
+      "title": "Praktikum (m/f/d) - Data & AI Engineering",
+      "company": "Scalefree International GmbH",
+      "location": "Hanover",
+      "url": "https://www.arbeitnow.com/jobs/companies/scalefree-international-gmbh/praktikum-data-ai-engineering-hanover-243566",
       "source": "Arbeitnow",
       "matchScore": 25
     },
@@ -393,34 +402,18 @@
       "matchScore": 25
     },
     {
-      "title": "Manager, Data Engineer, Global Client Solutions",
-      "company": "wppmedia",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/manager-data-engineer-global-client-solutions-london-204021",
+      "title": "Data Analyst (Mensch) mit dem Schwerpunkt Go-to-Market & Insights",
+      "company": "Eventinc GmbH",
+      "location": "Hamburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/eventinc-gmbh/data-analyst-mensch-mit-dem-schwerpunkt-go-to-market-insights-hamburg-101347",
       "source": "Arbeitnow",
       "matchScore": 20
     },
     {
-      "title": "Engineering Manager - Data Engineering - Paris",
-      "company": "shifttechnology",
-      "location": "",
-      "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/engineering-manager-data-engineering-paris-61138",
-      "source": "Arbeitnow",
-      "matchScore": 20
-    },
-    {
-      "title": "Stagiaire Data Analyst – Reporting & Automatisation H/F",
-      "company": "Agence du Numérique en Santé",
-      "location": "Paris, Île-de-France, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/agence-du-numerique-en-sante/stagiaire-data-analyst-reporting-automatisation-h-f-paris-104423",
-      "source": "Arbeitnow",
-      "matchScore": 20
-    },
-    {
-      "title": "Data Engineer/Analyst",
-      "company": "capco",
-      "location": "",
-      "url": "https://www.arbeitnow.ch/jobs/companies/capco/data-engineer-analyst-218518",
+      "title": "Software Entwickler:in mit Schwerpunkt GenAI",
+      "company": "Mayflower GmbH",
+      "location": "Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/software-entwicklerin-mit-schwerpunkt-genai-munich-347173",
       "source": "Arbeitnow",
       "matchScore": 20
     },
@@ -544,21 +537,6 @@
       "matchScore": 20
     },
     {
-      "title": "Senior Machine Learning Engineer",
-      "company": "Coinbase",
-      "location": "Remote - USA",
-      "description": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;Ready to do the most impactful work of your career? &lt;a href=&quot;https://www.coinbase.com/?utm_campaign=mt_o_m_w_m_m__coi_0_jd-onchain&amp;amp;utm_source=coinbase&quot; target=&quot;_blank&quot;&gt;Coinbase&lt;/a&gt; is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.&lt;/p&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;p&gt;The ML &amp;amp; Discovery team in Consumer Growth builds the machine learning systems that help millions of customers discover what to trade and engage with next across crypto, equities, derivatives, and prediction markets. Our models and platforms power personalized feed and asset ranking, intelligent notification orchestration, and LLM-driven market insights across the Coinbase app. As a Senior Machine Learning Engineer (L5) you will own end-to-end initiatives across the ML lifecycle, from problem formulation, feature engineering, and modeling to production serving and online A/B experimentation. Partnering closely with Product, Data Science, and Engineering in a high-velocity, data-driven environment, you will shape our team&#39;s roadmap, raise our engineering quality bar, and use AI-native workflows to deliver measurable business impact.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;What you’ll do:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Own end-to-end machine learning initiatives from problem formulation and offline evaluation to production deployment and online A/B testing, driving measurable lifts in user engagement, retention, and trading activity.&lt;/li&gt;\n&lt;li&gt;Build and iterate on multi-stage recommendation, retrieval, and contextual bandit models that serve personalized experiences to millions of users across crypto, equities, derivatives, and prediction markets.&lt;/li&gt;\n&lt;li&gt;Design intelligent notification orchestration, candidate ranking, and targeting systems that match users with timely, high-value alerts while avoiding fatigue and improving user experience.&lt;/li&gt;\n&lt;li&gt;Develop production LLM pipelines, grounding workflows, and automated evaluation loops that generate accurate, real-time market insights and personalized financial content.&lt;/li&gt;\n&lt;li&gt;Architect resilient, low-latency model serving services and real-time feature pipelines, eliminating technical debt, leading incident response, and raising our operational reliability bar.&lt;/li&gt;\n&lt;li&gt;Partner with Product, Data Science, and Engineering to shape the team roadmap, mentor L3-L4 engineers, and build AI-native workflows and automation that multiply team velocity.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;Required Skills and Experience:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;5+ years of experience in machine learning engineering and software development, with a track record of shipping production ML systems that move customer and business metrics.&lt;/li&gt;\n&lt;li&gt;Proven track record in one or more relevant domains: recommendation systems, multi-stage ranking and retrieval, contextual bandits, notification targeting, or production LLM applications.&lt;/li&gt;\n&lt;li&gt;Strong software engineering and data skills in a backend language like Python or Go, with hands-on proficiency in modern ML and data stacks (such as PyTorch, GBDTs, Spark/Databricks, Ray, Kafka, and/or Tecton).&lt;/li&gt;\n&lt;li&gt;Deep practical knowledge of offline model evaluation, training-serving skew mitigation, and design/interpretation of online A/B experiments tied to business metrics.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to drive complex projects end-to-end, make pragmatic architectural trade-offs, and mentor junior engineers.&lt;/li&gt;\n&lt;li&gt;Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;em&gt;&amp;nbsp;&lt;/em&gt;P77866&lt;/p&gt;\n&lt;p&gt;&lt;em&gt;#LI-Remote&lt;/em&gt;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-pay-transparency&quot;&gt;&lt;div class=&quot;pay-input&quot;&gt;&lt;div class=&quot;description&quot;&gt;&lt;p&gt;&lt;strong&gt;Pay Transparency Notice:&lt;/strong&gt;&lt;strong&gt;&lt;em&gt; &lt;/em&gt;&lt;/strong&gt;Base salary varies by location (see range below). Total compensation may also include equity and bonus eligibility, and benefits (medical, dental, vision, 401(k)).&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;title&quot;&gt;Annual base salary range (excluding equity and bonus):&lt;/div&gt;&lt;div class=&quot;pay-range&quot;&gt;&lt;span&gt;$213,750&lt;/span&gt;&lt;span class=&quot;divider&quot;&gt;&amp;mdash;&lt;/span&gt;&lt;span&gt;$225,000 USD&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;ul&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;strong&gt;&lt;em&gt;Application Limit: &lt;/em&gt;&lt;/strong&gt;Candidates may submit a maximum of 3 applications within a 6-month period.&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Equal Opportunity Employer: &lt;/strong&gt;Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;US Applicants: &lt;/strong&gt;View&lt;a href=&quot;https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/eppac.pdf&quot;&gt; Employee Rights&lt;/a&gt;,&lt;a href=&quot;https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12.pdf&quot;&gt; Know Your Rights&lt;/a&gt;, and&lt;a href=&quot;https://static-assets.coinbase.com/e-verify.pdf&quot;&gt; E-Verify&lt;/a&gt; Notice of Participation.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Accommodations: &lt;/strong&gt;If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com.&amp;nbsp;Need screen reading technology?&lt;a href=&quot;https://chromewebstore.google.com/detail/screen-reader/kgejglhpjiefppelpmljglcjbhoiplfn&quot;&gt; Click here&lt;/a&gt; to download a free compatible screen reader and view the&lt;a href=&quot;http://www.chromevox.com/tutorial/&quot;&gt;&lt;strong&gt; &lt;/strong&gt;tutorial&lt;/a&gt;.&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-style: italic; font-size: 8pt;&quot;&gt;&lt;span style=&quot;font-size: 8pt;&quot;&gt;&lt;em&gt;&lt;strong&gt;Data Privacy &amp;amp; Arbitration: &lt;/strong&gt;By submitting your application, you agree to our&lt;a href=&quot;https://www.coinbase.com/legal/applicant_privacy_notice&quot;&gt; Candidate Privacy Notice&lt;/a&gt;. US applicants: By submitting your application, you agree to&lt;a href=&quot;https://www.coinbase.com/legal/application-arbitration-agreement&quot;&gt; Arbitration of Disputes&lt;/a&gt;.&lt;br&gt;&lt;/em&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;div id=&quot;fortidlp-input-element-parent&quot;&gt;&lt;/div&gt;&lt;/div&gt;",
-      "skills": [
-        "python",
-        "machine learning"
-      ],
-      "salary": "Not specified",
-      "experience": "Not specified",
-      "source": "Greenhouse",
-      "url": "https://www.coinbase.com/careers/positions/8347602?gh_jid=8347602",
-      "matchScore": 15
-    },
-    {
       "title": "Senior Machine Learning Engineer, CX ",
       "company": "Coinbase",
       "location": "Remote - USA",
@@ -590,10 +568,10 @@
       "matchScore": 15
     },
     {
-      "title": "Product Engineer - Agentic AI Squad",
-      "company": "Nory",
-      "location": "UK - Remote",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/nory/remote-product-engineer-agentic-ai-squad-295447",
+      "title": "Senior Data Scientist",
+      "company": "Mubi",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/mubi/senior-data-scientist-london-89670",
       "source": "Arbeitnow",
       "matchScore": 10
     },
@@ -636,228 +614,202 @@
       "matchScore": 10
     },
     {
-      "title": "Senior Fullstack AI Engineer (w/m/d)",
-      "company": "Stackfuel",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-fullstack-ai-engineer-berlin-186730",
+      "title": "Director of Machine Learning (Viator)",
+      "company": "tripadvisor",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/tripadvisor/director-of-machine-learning-viator-london-466383",
       "source": "Arbeitnow",
       "matchScore": 5
     },
     {
-      "title": "Senior Fullstack AI Engineer (f/m/d)",
-      "company": "Stackfuel",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-fullstack-ai-engineer-berlin-310374",
-      "source": "Arbeitnow",
-      "matchScore": 5
-    },
-    {
-      "title": "Senior Machine Learning Engineer, Personalization",
-      "company": "Spotify",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452",
-      "salary": "Not specified",
-      "experience": "Not specified",
-      "source": "RemoteOK",
-      "matchScore": 5
-    },
-    {
-      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-      "company": "databricks",
-      "location": "",
-      "url": "https://www.arbeitnow.com/jobs/companies/databricks/lead-solutions-architect-generative-ai-emea-emerging-dnb-414618",
+      "title": "E-Commerce Developer – AI & Automation",
+      "company": "Kijimea",
+      "location": "Gräfelfing/Munich",
+      "url": "https://www.arbeitnow.com/jobs/companies/kijimea/e-commerce-developer-ai-automation-grafelfing-496128",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "HR AI and Automation Lead (All Genders)",
-      "company": "Skdse",
+      "title": "Senior Paid Social Manager / Media Buyer (Meta & TikTok) (m/f/d)",
+      "company": "We Love X GmbH",
       "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/hr-ai-and-automation-lead-all-genders-berlin-436357",
+      "url": "https://www.arbeitnow.com/jobs/companies/we-love-x-gmbh/senior-paid-social-manager-media-buyer-meta-tiktok-berlin-36511",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Frontend Engineer - Agentic AI",
-      "company": "Hawk",
+      "title": "Principal Software Developer (f/m/d) - Market Data",
+      "company": "Solactive AG",
+      "location": "Dresden",
+      "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/principal-software-developer-market-data-dresden-66599",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "AI-First Adoption Lead (m/w/d) KI- Einführung und Prozessautomatisierung",
+      "company": "benuta GmbH",
+      "location": "Bonn",
+      "url": "https://www.arbeitnow.com/jobs/companies/benuta-gmbh/ai-first-adoption-lead-ki-einfuhrung-und-prozessautomatisierung-bonn-202426",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "SAP SD Developer (ABAP) – AI Integration (f/m/d)",
+      "company": "Workist GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/workist-gmbh/sap-sd-developer-abap-ai-integration-berlin-243935",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "(Senior) AI Solution Engineer (w/m/d)",
+      "company": "Workist GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/workist-gmbh/senior-ai-solution-engineer-berlin-472318",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Senior AI Architect & Consultant (m/w/d)",
+      "company": "Mayflower GmbH",
+      "location": "Würzburg",
+      "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/senior-ai-architect-consultant-wurzburg-257272",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Head of Data Platform (m/f/d)",
+      "company": "Solactive AG",
+      "location": "Frankfurt am Main",
+      "url": "https://www.arbeitnow.com/jobs/companies/solactive-ag/head-of-data-platform-frankfurt-am-main-143941",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Senior AI Solutions Entwickler:in",
+      "company": "Mayflower GmbH",
       "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/hawk/frontend-engineer-agentic-ai-munich-237317",
+      "url": "https://www.arbeitnow.com/jobs/companies/mayflower-gmbh/senior-ai-solutions-entwicklerin-munich-214422",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior Software Engineer, Containers",
-      "company": "chainguard",
-      "location": "",
-      "url": "https://www.arbeitnow.com/jobs/companies/chainguard/senior-software-engineer-containers-120070",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Working Student / Intern GTM AI Growth Development (f/m/d)",
-      "company": "plancraft",
-      "location": "Hamburg (hybrid)",
-      "url": "https://www.arbeitnow.com/jobs/companies/plancraft/working-student-intern-gtm-ai-growth-development-hamburg-411526",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "AI Systems Architect",
-      "company": "Sanovio",
+      "title": "Investment Banking Analyst (m/w/d) - Überdurchschnittlich attraktive Vergütung im Topquartil der Inv",
+      "company": "FCF Fox Corporate Finance GmbH",
       "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/sanovio/ai-systems-architect-munich-323170",
+      "url": "https://www.arbeitnow.com/jobs/companies/fcf-fox-corporate-finance-gmbh/investment-banking-analyst-uberdurchschnittlich-attraktive-vergutung-im-topquartil-der-inv-munich-210690",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior DevOps Engineer AI / Infrastructure (w/m/d)",
-      "company": "Stackfuel",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-devops-engineer-ai-infrastructure-berlin-212124",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior DevOps Engineer AI / Infrastructure (f/m/d)",
-      "company": "Stackfuel",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-devops-engineer-ai-infrastructure-berlin-12322",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Forward Deployed Engineer - AI / Fullstack (f/m/d)",
-      "company": "Stackfuel",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-forward-deployed-engineer-ai-fullstack-berlin-241236",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Forward Deployed Engineer - AI / Fullstack (w/m/d)",
-      "company": "Stackfuel",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/stackfuel/senior-forward-deployed-engineer-ai-fullstack-berlin-191876",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "(Senior) AI Researcher, Robotics AI (f/m/d)",
-      "company": "Alephalpha",
-      "location": "Heidelberg",
-      "url": "https://www.arbeitnow.com/jobs/companies/alephalpha/senior-ai-researcher-robotics-ai-heidelberg-429579",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "AI R&D Software Engineer – Multilinguality (f/m/d)",
-      "company": "Alephalpha",
-      "location": "Heidelberg",
-      "url": "https://www.arbeitnow.com/jobs/companies/alephalpha/ai-rd-software-engineer-multilinguality-heidelberg-165524",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior AI Researcher: LLM post-training for hallucination reduction (f/m/d)",
-      "company": "Alephalpha",
-      "location": "Heidelberg",
-      "url": "https://www.arbeitnow.com/jobs/companies/alephalpha/senior-ai-researcher-llm-post-training-for-hallucination-reduction-heidelberg-240041",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior AI R&D Engineer - Performance - Pre-training (f/m/d)",
-      "company": "Alephalpha",
-      "location": "Heidelberg",
-      "url": "https://www.arbeitnow.com/jobs/companies/alephalpha/senior-ai-rd-engineer-performance-pre-training-heidelberg-382234",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "(Strategic) Account Executive - Retail / CPG",
-      "company": "celonis",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/celonis/strategic-account-executive-retail-cpg-munich-15406",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Specialist Solutions Architect (AI/ML)",
-      "company": "databricks",
+      "title": "Senior Data Engineer",
+      "company": "Swap",
       "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/senior-specialist-solutions-architect-ai-ml-london-76100",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/swap/senior-data-engineer-london-301535",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior Business Analyst",
-      "company": "sonyinteractiveentertainmentglobal",
+      "title": "Data Projects Analyst",
+      "company": "Addepar1",
+      "location": "Edinburgh",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/addepar1/data-projects-analyst-edinburgh-303415",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Senior Data Product Manager - Control",
+      "company": "Perk",
       "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/senior-business-analyst-london-471995",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/perk/senior-data-product-manager-control-london-435079",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior Associate, Data, Tech & Analytics, Global Client Solutions",
-      "company": "wppmedia",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/senior-associate-data-tech-analytics-global-client-solutions-london-212014",
+      "title": "Software Engineer II – AI Infrastructure - Intelligence & Personalisation",
+      "company": "Payward",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/software-engineer-ii-ai-infrastructure-intelligence-personalisation-london-123055",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Manager, Data Excellence, Global Client Solutions",
-      "company": "wppmedia",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/manager-data-excellence-global-client-solutions-london-267413",
+      "title": "Senior Software Engineer – AI Infrastructure",
+      "company": "Payward",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/senior-software-engineer-ai-infrastructure-london-276219",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Director, Data Strategy, UK",
-      "company": "wppmedia",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/director-data-strategy-uk-london-466301",
+      "title": "Staff Software Engineer – AI Infrastructure",
+      "company": "Payward",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/staff-software-engineer-ai-infrastructure-london-264373",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Associate Director, Sports & Entertainment - Project Delivery, UK (FTC)",
-      "company": "wppmedia",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-director-sports-entertainment-project-delivery-uk-ftc-london-135154",
+      "title": "Software Engineer II – AI Infrastructure",
+      "company": "Payward",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/software-engineer-ii-ai-infrastructure-london-230864",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Associate Director, Sports & Entertainment - Project Delivery, UK",
-      "company": "wppmedia",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-director-sports-entertainment-project-delivery-uk-london-300461",
+      "title": "Staff Software Engineer – AI Infrastructure - Intelligence & Personalisation",
+      "company": "Payward",
+      "location": "United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/staff-software-engineer-ai-infrastructure-intelligence-personalisation-london-162404",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Associate Director, Sports & Entertainment - Development, UK",
-      "company": "wppmedia",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/wppmedia/associate-director-sports-entertainment-development-uk-london-355732",
+      "title": "Senior Product Designer, AI Agents & Assistants",
+      "company": "Dashlane",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/dashlane/senior-product-designer-ai-agents-assistants-paris-485301",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Lead/Senior Planner - Data Centre (Norway)",
-      "company": "Cmr.london",
-      "location": "Location TBC",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cmrlondon/lead-senior-planner-data-centre-norway-location-tbc-5016",
+      "title": "Ingénieur(e) IAM/IGA - Sailpoint IIQ Paris/Lille",
+      "company": "Decathlontechnology",
+      "location": "Paris, Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/ingenieure-iam-iga-sailpoint-iiq-paris-lille-paris-paris-94184",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Associate Partner Data and Analytics",
-      "company": "Metyis AG",
-      "location": "London, England, United Kingdom",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/metyis-ag/associate-partner-data-and-analytics-london-335122",
+      "title": "Head of Data Center Engineering & Projects – Directeur·rice Ingénierie & Projets (H/F)",
+      "company": "Is@talent",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/is-at-talent/head-of-data-center-engineering-projects-directeurrice-ingenierie-projets-h-f-paris-304887",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "RWE Data Manager",
+      "company": "Excelya",
+      "location": "Boulogne-Billancourt, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/excelya/rwe-data-manager-boulogne-billancourt-463399",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Senior Recruitment Analyst",
+      "company": "Canonical_Managed_Posts",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/senior-recruitment-analyst-paris-148411",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Graduate Recruitment Analyst",
+      "company": "Canonical_Managed_Posts",
+      "location": "Lyon",
+      "url": "https://www.arbeitnow.fr/jobs/companies/canonical-managed-posts/graduate-recruitment-analyst-lyon-485663",
       "source": "Arbeitnow",
       "matchScore": 0
     },
@@ -870,58 +822,34 @@
       "matchScore": 0
     },
     {
-      "title": "CDI - CHEF DE PRODUIT CHAINE ET TRAME HOMME (H/F)",
-      "company": "JACQUEMUS",
-      "location": "Paris HQ, Île de France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/jacquemus/cdi-chef-de-produit-chaine-et-trame-homme-h-f-paris-hq-ile-de-france-107405",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Talent Acquisition - CDI Paris - Theodo Data",
-      "company": "Theodo",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/talent-acquisition-cdi-paris-theodo-data-337413",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Associate Staffing Manager - CDI Paris - Theodo Data",
-      "company": "Theodo",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/theodo/associate-staffing-manager-cdi-paris-theodo-data-499788",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Data Platform Engineer",
-      "company": "shifttechnology",
+      "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+      "company": "databricks",
       "location": "",
-      "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-platform-engineer-77860",
+      "url": "https://www.arbeitnow.fr/jobs/companies/databricks/lead-solutions-architect-generative-ai-emea-emerging-dnb-64566",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior Data Engineer - Databricks & Spark",
-      "company": "shifttechnology",
+      "title": "Cyber Security Engineer/ Analyst (all genders) CH",
+      "company": "BSI Software",
+      "location": "Baar, Zug, Schweiz",
+      "url": "https://www.arbeitnow.ch/jobs/companies/bsi-software/cyber-security-engineer-analyst-all-genders-ch-baar-451842",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "AI Applied Engineer",
+      "company": "Artefactjobs",
+      "location": "Lausanne, Vaud",
+      "url": "https://www.arbeitnow.ch/jobs/companies/artefactjobs/ai-applied-engineer-lausanne-vaud-459681",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Senior Financial Analyst",
+      "company": "Revloncorporate",
       "location": "",
-      "url": "https://www.arbeitnow.fr/jobs/companies/shifttechnology/senior-data-engineer-databricks-spark-283629",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Value Engineer - Supply Chain",
-      "company": "celonis",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/celonis/senior-value-engineer-supply-chain-paris-329746",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Data Annotator",
-      "company": "Signal Processing Engineer (RF Processing & Analytics)",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/data-annotator-paris-225815",
+      "url": "https://www.arbeitnow.ch/jobs/companies/revloncorporate/senior-financial-analyst-229685",
       "source": "Arbeitnow",
       "matchScore": 0
     },
@@ -930,6 +858,46 @@
       "company": "SwissPeak Partners GmbH",
       "location": "Zurich, Zürich, Switzerland",
       "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-processes-and-data-zurich-399871",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Operations Manager – Rollout & Maintenance NL/FR (all genders)",
+      "company": "ubitricity - Gesellschaft für verteilte Energiesysteme mbH",
+      "location": "Amsterdam",
+      "url": "https://www.arbeitnow.nl/jobs/companies/ubitricity-gesellschaft-fur-verteilte-energiesysteme-mbh/operations-manager-rollout-maintenance-nl-fr-all-genders-amsterdam-122670",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Nail Technician | Nail Stylist | Nail Master",
+      "company": "Ezoncs Utrecht",
+      "location": "Utrecht",
+      "url": "https://www.arbeitnow.nl/jobs/companies/ezoncs-utrecht/nail-technician-nail-stylist-nail-master-utrecht-133042",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Master Data Specialist",
+      "company": "Destinusgroup",
+      "location": "Hengelo, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/destinusgroup/master-data-specialist-hengelo-60966",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Senior Consultant Zorg, ICT & AI",
+      "company": "IG&H",
+      "location": "Utrecht, Utrecht, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-consultant-zorg-ict-ai-utrecht-49923",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Lead Data & AI",
+      "company": "IG&H",
+      "location": "Utrecht, Utrecht, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/igh/lead-data-ai-utrecht-216170",
       "source": "Arbeitnow",
       "matchScore": 0
     },
@@ -962,30 +930,6 @@
       "company": "DPG Media",
       "location": "Amsterdam, Noord-Holland, Nederland",
       "url": "https://www.arbeitnow.nl/jobs/companies/dpg-media/senior-backend-engineer-genai-platform-amsterdam-97115",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Data Center Recruiter",
-      "company": "Nebius",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/nebius/data-center-recruiter-amsterdam-348526",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "AI native | Senior Product Designer",
-      "company": "Simvia",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/simvia/ai-native-senior-product-designer-amsterdam-385702",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Software Architect Azure AI",
-      "company": "adesso Netherlands",
-      "location": "Utrecht, Utrecht, Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/adesso-netherlands/software-architect-azure-ai-utrecht-59974",
       "source": "Arbeitnow",
       "matchScore": 0
     },
@@ -1170,21 +1114,8 @@
       "isNew": true,
       "source": "Remotive",
       "matchScore": 0
-    },
-    {
-      "title": "Freelance Writer",
-      "company": "IAPWE",
-      "location": "Worldwide",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-      "salary": "$50-$75 /hour",
-      "experience": "Not specified",
-      "fitScore": 80,
-      "category": "Remote",
-      "isNew": true,
-      "source": "Remotive",
-      "matchScore": 0
     }
   ],
-  "totalJobs": 105,
-  "lastUpdated": "2026-12-05T08:13:12.703479+00:00"
+  "totalJobs": 97,
+  "lastUpdated": "2026-12-06T07:58:16.461085+00:00"
 }
