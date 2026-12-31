@@ -1,6 +1,14 @@
 {
   "jobs": [
     {
+      "title": "Data Scientist - Graph Machine Learning H/F",
+      "company": "Excelya",
+      "location": "Saclay, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/excelya/data-scientist-graph-machine-learning-h-f-saclay-201815",
+      "source": "Arbeitnow",
+      "matchScore": 55
+    },
+    {
       "title": "Finance and Strategy Data Analyst",
       "company": "Stripe",
       "location": "Bengaluru",
@@ -63,32 +71,6 @@
       "matchScore": 35
     },
     {
-      "title": "Manager - Business data scientist marketing & Commercial Effectiveness (H/F/N)",
-      "company": "Ekimetrics",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/ekimetrics/manager-business-data-scientist-marketing-commercial-effectiveness-paris-271374",
-      "source": "Arbeitnow",
-      "matchScore": 30
-    },
-    {
-      "title": "Data Scientist",
-      "company": "BridgeFund",
-      "location": "Amsterdam, Noord-Holland, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/bridgefund/data-scientist-amsterdam-106451",
-      "source": "Arbeitnow",
-      "matchScore": 30
-    },
-    {
-      "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
-      "company": "CrowdStrike",
-      "location": "US Only",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
-      "salary": "Not specified",
-      "experience": "Not specified",
-      "source": "RemoteOK",
-      "matchScore": 30
-    },
-    {
       "title": "Data Scientist",
       "company": "Stripe",
       "location": "Toronto",
@@ -149,18 +131,34 @@
       "matchScore": 30
     },
     {
-      "title": "Forward Deployed AI Engineer (m/w/d) – Multi-Agent Systems & AI Venture Building",
-      "company": "advanced engineering GmbH",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/advanced-engineering-gmbh/forward-deployed-ai-engineer-multi-agent-systems-ai-venture-building-munich-232597",
+      "title": "Forward Deployed AI Engineer (m/w/d)",
+      "company": "ANGEHEUERT GmbH",
+      "location": "Homeoffice",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044",
       "source": "Arbeitnow",
       "matchScore": 25
     },
     {
-      "title": "Working Student (AI Engineering)",
-      "company": "Enjins",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/enjins/working-student-ai-engineering-amsterdam-362359",
+      "title": "Junior AI Engineer (m/w/d) | Vollzeit",
+      "company": "IT Nunweiler GmbH",
+      "location": "Hannover, Niedersachsen, Deutschland",
+      "url": "https://www.arbeitnow.com/jobs/companies/it-nunweiler-gmbh/junior-ai-engineer-vollzeit-hannover-27822",
+      "source": "Arbeitnow",
+      "matchScore": 25
+    },
+    {
+      "title": "Forward Deployed AI Engineer (m/w/d)",
+      "company": "ANGEHEUERT GmbH Personalberatung",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
+      "source": "Arbeitnow",
+      "matchScore": 25
+    },
+    {
+      "title": "Forward Deployed AI Engineer - France",
+      "company": "Neuralconcept",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/neuralconcept/forward-deployed-ai-engineer-france-paris-459823",
       "source": "Arbeitnow",
       "matchScore": 25
     },
@@ -248,7 +246,7 @@
     {
       "title": "PhD Machine Learning Engineer, Intern",
       "company": "Stripe",
-      "location": "San Francisco, New York City, Seattle",
+      "location": "Toronto",
       "description": "&lt;h2&gt;&lt;strong&gt;Who we are&lt;/strong&gt;&lt;/h2&gt;\n&lt;h3&gt;&lt;strong&gt;About Stripe&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;h3&gt;&lt;strong&gt;About the internship&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Stripe&#39;s Applied ML, Data Science, Risk, and Payments organizations are excited to offer PhD machine learning engineering internships for the summer of 2027. This is an exceptional opportunity to contribute to critical projects that directly enhance Stripe&#39;s suite of products, focusing on areas such as foundation models used for dozens of tasks e.g. fraud detection, enhanced support, and predicting user behavior.&lt;/p&gt;\n&lt;p&gt;As an intern, you&#39;ll tackle challenging problems at the intersection of finance, technology, and data. You&#39;ll have the chance to work on creative projects like the Stripe Assistant and the Stripe Foundation Model, which leverage machine learning to revolutionize how businesses interact with financial services and data.&lt;/p&gt;\n&lt;h3&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;Develop and deploy large-scale machine learning systems that drive significant business value across various domains.&lt;/li&gt;\n&lt;li&gt;Engage in the end-to-end process of designing, training, improving, and launching machine learning models.&lt;/li&gt;\n&lt;li&gt;Write production-scale ML models that will be deployed to help Stripe enable economic infrastructure access for a diverse range of businesses globally.&lt;/li&gt;\n&lt;li&gt;Collaborate across teams to incorporate feedback and proactively seek solutions to challenges.&lt;/li&gt;\n&lt;li&gt;Rapidly learn new technologies and approaches, demonstrating a strong ability to ask insightful questions and communicate the status of your work effectively.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h2&gt;&lt;strong&gt;Who you are&lt;/strong&gt;&lt;/h2&gt;\n&lt;h3&gt;&lt;strong&gt;Minimum requirements&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul&gt;\n&lt;li&gt;A deep understanding of computer science, obtained through the pursuit of a PhD in Computer Science, Machine Learning, or a closely related field, with the expectation of graduating in winter 2027 or spring/summer 2028.&lt;/li&gt;\n&lt;li&gt;Practical experience with programming and machine learning, evidenced by projects, classwork, or research. Familiarity with languages such as&amp;nbsp;Python, Scala, Spark and libraries such as Pandas, NumPy, and Scikit-learn.&lt;/li&gt;\n&lt;li&gt;Expertise in areas of machine learning such as supervised and unsupervised learning techniques, ML operations, and possibly experience in Large Language Models or Reinforcement Learning.&lt;/li&gt;\n&lt;li&gt;Demonstrated ability to work on collaborative projects, with experience in receiving and applying feedback from various stakeholders.&lt;/li&gt;\n&lt;li&gt;A proactive approach to learning unfamiliar systems and a demonstrated ability to understand complex systems independently.&lt;/li&gt;\n&lt;li&gt;\n&lt;div class=&quot;_1zh- _8lfz&quot;&gt;\n&lt;div class=&quot;_38io _30jd _9aou&quot;&gt;\n&lt;div class=&quot;_h46 _8lfz&quot;&gt;\n&lt;div class=&quot;_1n-_ _6hy- _8lf-&quot;&gt;Intent to return to the degree-program after the completion of the internship/co-op.&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/div&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Preferred qualifications&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;You Might Also Have:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Two years of university education or equivalent experience, with in-depth knowledge in specific domains of machine learning.&lt;/li&gt;\n&lt;li&gt;Published and presented peer-reviewed articles in top-tier venues.&lt;/li&gt;\n&lt;li&gt;Experience in writing high-quality pull requests, maintaining good test coverage, and completing projects with minimal defects.&lt;/li&gt;\n&lt;li&gt;Familiarity with navigating new codebases and managing work across different programming languages.&lt;/li&gt;\n&lt;li&gt;Excellent written communication skills to clearly articulate your work to both team members and wider Stripe audiences.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;h3&gt;&lt;strong&gt;Application requirements&lt;/strong&gt;&lt;/h3&gt;\n&lt;p&gt;Please submit the following with your application:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;A detailed resume or LinkedIn profile showcasing your work history.&lt;/li&gt;\n&lt;li&gt;Examples of relevant work and your approach to learning, such as GitHub repositories, StackOverflow contributions, or other project portfolios.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;Join us for an unforgettable summer internship and help shape the future of global commerce. At Stripe, you won&#39;t just be working on theoretical projects; you&#39;ll make a tangible impact on the world&#39;s economic infrastructure.&lt;/p&gt;",
       "skills": [
         "python",
@@ -261,7 +259,7 @@
       "salary": "Not specified",
       "experience": "Not specified",
       "source": "Greenhouse",
-      "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+      "url": "https://stripe.com/jobs/search?gh_jid=8328664",
       "matchScore": 25
     },
     {
@@ -314,10 +312,26 @@
       "matchScore": 25
     },
     {
-      "title": "Data Engineer (F/H/NB)",
-      "company": "SFEIR",
-      "location": "Bordeaux",
-      "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/data-engineer-b-bordeaux-239157",
+      "title": "Data Engineer",
+      "company": "Royal Den Hartogh Logistics",
+      "location": "Rotterdam, Zuid-Holland, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/royal-den-hartogh-logistics/data-engineer-rotterdam-158196",
+      "source": "Arbeitnow",
+      "matchScore": 20
+    },
+    {
+      "title": "Stagiair MSc Computer Vision",
+      "company": "Upfront",
+      "location": "Rotterdam, Zuid-Holland, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/upfront/stagiair-msc-computer-vision-rotterdam-341872",
+      "source": "Arbeitnow",
+      "matchScore": 20
+    },
+    {
+      "title": "Credit Risk Data Analyst",
+      "company": "Hiltermann Lease BV",
+      "location": "Hoofddorp, Noord-Holland, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/hiltermann-lease-bv/credit-risk-data-analyst-hoofddorp-256148",
       "source": "Arbeitnow",
       "matchScore": 20
     },
@@ -429,18 +443,10 @@
       "matchScore": 15
     },
     {
-      "title": "Senior Business Data Scientist - Marketing & Commercial effectiveness (H/M/N)",
-      "company": "Ekimetrics",
-      "location": "Paris",
-      "url": "https://www.arbeitnow.fr/jobs/companies/ekimetrics/senior-business-data-scientist-marketing-commercial-effectiveness-paris-246199",
-      "source": "Arbeitnow",
-      "matchScore": 10
-    },
-    {
-      "title": "Lead Data Scientist, Vinted Go Carrier Technology",
-      "company": "Vinteden",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/lead-data-scientist-vinted-go-carrier-technology-amsterdam-251582",
+      "title": "Senior Data Scientist (m/w/d)",
+      "company": "Machine Learning Reply",
+      "location": "Munich, Bayern, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/machine-learning-reply/senior-data-scientist-munich-177671",
       "source": "Arbeitnow",
       "matchScore": 10
     },
@@ -473,186 +479,306 @@
       "matchScore": 10
     },
     {
-      "title": "Senior AI Engineer",
-      "company": "Tomtom",
-      "location": "Amsterdam, The Netherlands",
-      "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-engineer-amsterdam-the-netherlands-447060",
+      "title": "Senior Python Backend Engineer (m/f/x)",
+      "company": "Makersite GmbH",
+      "location": "Remote job",
+      "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-282242",
       "source": "Arbeitnow",
       "matchScore": 5
     },
     {
-      "title": "Trainee Event & Marketing (m/w/d)",
-      "company": "EUPD Research Sustainable Management GmbH",
-      "location": "Bonn",
-      "url": "https://www.arbeitnow.com/jobs/companies/eupd-research-sustainable-management-gmbh/trainee-event-marketing-bonn-6039",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Data Platform & BI Lead (f/m/d)",
-      "company": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/data-platform-bi-lead-parsdorf-bavaria-489896",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Data Platform Engineer (Mid-Level)",
-      "company": "sumup",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/sumup/data-platform-engineer-mid-level-berlin-329247",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Marketplace & Retail Lead (m/w/d)",
-      "company": "bamtoo GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/bamtoo-gmbh/marketplace-retail-lead-berlin-388718",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
-      "company": "IndieKidz GmbH",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "AI Product Engineer Java (m/w/d)",
-      "company": "ehotel AG",
-      "location": "Berlin",
-      "url": "https://www.arbeitnow.com/jobs/companies/ehotel-ag/ai-product-engineer-java-berlin-39918",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Fonds-Daten Analyst / Investor Reporting",
-      "company": "coni+partner AG",
-      "location": "Frankfurt am Main",
-      "url": "https://www.arbeitnow.com/jobs/companies/conipartner-ag/fonds-daten-analyst-investor-reporting-frankfurt-am-main-403183",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Data Protection & Quality Management Officer",
-      "company": "orcristtechnologies",
+      "title": "Senior Manager, Paid Social",
+      "company": "Quince",
       "location": "",
-      "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-protection-quality-management-officer-222873",
+      "url": "https://www.arbeitnow.com/jobs/companies/quince/senior-manager-paid-social-489777",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "(Senior) Full Stack Engineer (m/f/d) Python",
-      "company": "Yoummday",
-      "location": "Munich",
-      "url": "https://www.arbeitnow.com/jobs/companies/yoummday/senior-full-stack-engineer-python-munich-27971",
+      "title": "Senior Accountant (w/m/d) - AI-native Steuerkanzlei",
+      "company": "Skalar",
+      "location": "München",
+      "url": "https://www.arbeitnow.com/jobs/companies/skalar/senior-accountant-ai-native-steuerkanzlei-munich-70374",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Werkstudent (m/w/d) Projektentwicklung Photovoltaik",
+      "company": "Novar Nederland BV",
+      "location": "Berlijn, Berlijn, Duitsland",
+      "url": "https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-184150",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Integration Specialist – Electronic Data Interchange (EDI)",
+      "company": "Intersnack IT KG",
+      "location": "Düsseldorf, Nordrhein-Westfalen, Germany",
+      "url": "https://www.arbeitnow.com/jobs/companies/intersnack-it-kg/integration-specialist-electronic-data-interchange-edi-dusseldorf-209246",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Head of GTM Systems & AI (m/f/d)",
+      "company": "360Learning",
+      "location": "Berlin, Remote",
+      "url": "https://www.arbeitnow.com/jobs/companies/360learning/remote-head-of-gtm-systems-ai-175507",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Founding Software Engineer -Data Science and Agentic Workflows",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-software-engineer-data-science-and-agentic-workflows-stuttgart-400153",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "IT-Consultant Cloud & AI (m/w/d)",
+      "company": "JL.Digital GmbH",
+      "location": "Frankfurt am Main",
+      "url": "https://www.arbeitnow.com/jobs/companies/jldigital-gmbh/it-consultant-cloud-ai-frankfurt-am-main-25891",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Traineeship (w/d/m): Projektkoordination \"Investment Biodiversität\"",
+      "company": "Der Finanzoptimist",
+      "location": "Frankfurt am Main",
+      "url": "https://www.arbeitnow.com/jobs/companies/der-finanzoptimist/traineeship-projektkoordination-investment-biodiversitat-frankfurt-am-main-100069",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Financial Analyst (d/w/m)",
+      "company": "Taxfix",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/taxfix/financial-analyst-berlin-485874",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Junior Project Manager (all genders) - Retail Kampagnen",
+      "company": "LIGANOVA GmbH",
+      "location": "Berlin",
+      "url": "https://www.arbeitnow.com/jobs/companies/liganova-gmbh/junior-project-manager-all-genders-retail-kampagnen-berlin-362894",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Account Executive  - Retail",
+      "company": "Lightspeedhq",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lightspeedhq/account-executive-retail-london-476856",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Staff Software Engineer, AI Libraries",
+      "company": "Wayve",
+      "location": "London, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/wayve/staff-software-engineer-ai-libraries-london-465472",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "AI Transformation Director",
+      "company": "Riplo",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/riplo/ai-transformation-director-london-98376",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Research Manager, AI Safety",
+      "company": "Pivotal",
+      "location": "London",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/pivotal/research-manager-ai-safety-london-211025",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
       "title": "Data Engineering Lead / Manager",
-      "company": "Manygroup",
+      "company": "ManyPets",
+      "location": "London, England, United Kingdom",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/manypets/data-engineering-lead-manager-london-303117",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Go-To-Market Strategy Analyst",
+      "company": "Unitedmedia",
       "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-64003",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/go-to-market-strategy-analyst-london-365632",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior Consultant (Data Engineer)",
-      "company": "Coeo",
-      "location": "Reading",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/coeo/senior-consultant-data-engineer-reading-195946",
+      "title": "Senior Data Platform Engineer (CDI)",
+      "company": "mirakllabs",
+      "location": "Bordeaux",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/senior-data-platform-engineer-cdi-bordeaux-87498",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior Dataplane Engineer, VPP / DPU (Security Network)",
-      "company": "Telnyx",
-      "location": "London",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/telnyx/senior-dataplane-engineer-vpp-dpu-security-network-london-155182",
+      "title": "Data Platform Engineer (CDI)",
+      "company": "mirakllabs",
+      "location": "Bordeaux",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-cdi-bordeaux-452686",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Data Management Analyst",
-      "company": "Hargreaves Lansdown",
-      "location": "Bristol",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/data-management-analyst-bristol-292700",
+      "title": "Data Platform Engineer",
+      "company": "mirakllabs",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/data-platform-engineer-paris-289436",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Database SysOps Engineer",
-      "company": "Hargreaves Lansdown",
-      "location": "Bristol",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/database-sysops-engineer-bristol-163743",
+      "title": "Site Reliability Engineer- Data Platform  (W/M/X)",
+      "company": "Veepee",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/veepee/site-reliability-engineer-data-platform-paris-380009",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Senior Data Engineer",
-      "company": "Square Enix Europe",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/square-enix-europe/senior-data-engineer-london-304763",
+      "title": "INGENIEUR DATA (F/H)",
+      "company": "PRIMAGAZ",
+      "location": "Courbevoie, Île-de-France, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/primagaz/ingenieur-data-f-h-courbevoie-350895",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Head of Data-Driven Insights",
-      "company": "Square Enix Europe",
-      "location": "London, UK",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/square-enix-europe/head-of-data-driven-insights-london-31003",
+      "title": "Product Manager Intern – Robotics & AI",
+      "company": "Inbolt.com",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/inboltcom/product-manager-intern-robotics-ai-paris-450536",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "CENTRALE LYON - PhD Silicon Photonics for Scalable Energy-Efficient AI Hardware Accelerators",
-      "company": "CENTRALE LYON",
-      "location": "Ecully, Auvergne-Rhône-Alpes, France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/centrale-lyon/centrale-lyon-phd-silicon-photonics-for-scalable-energy-efficient-ai-hardware-accelerators-ecully-289785",
+      "title": "Head of GTM Systems & AI",
+      "company": "360Learning",
+      "location": "Paris, Remote",
+      "url": "https://www.arbeitnow.fr/jobs/companies/360learning/remote-head-of-gtm-systems-ai-280001",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Lawyer, AI Expert",
-      "company": "Weekday 1",
-      "location": "France",
-      "url": "https://www.arbeitnow.fr/jobs/companies/weekday-1/remote-lawyer-ai-expert-france-497775",
+      "title": "Psychologue du travail",
+      "company": "Alan",
+      "location": "Paris, France",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alan/psychologue-du-travail-paris-france-402571",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Stagiaire ingénieur(e) production",
-      "company": "Isembard",
-      "location": "Wissous",
-      "url": "https://www.arbeitnow.fr/jobs/companies/isembard/stagiaire-ingenieure-production-wissous-284569",
+      "title": "Senior AI Research Engineer - LLM Training & Inference Infrastructure",
+      "company": "Datadog",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/datadog/senior-ai-research-engineer-llm-training-inference-infrastructure-paris-112880",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Supply Chain & Procurement Manager",
-      "company": "Coprod",
-      "location": "Lausanne",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coprod/supply-chain-procurement-manager-lausanne-8633",
+      "title": "Senior AI Research Engineer - GPU Systems & Kernels",
+      "company": "Datadog",
+      "location": "Paris",
+      "url": "https://www.arbeitnow.fr/jobs/companies/datadog/senior-ai-research-engineer-gpu-systems-kernels-paris-359469",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Risk Manager IT Data Governance",
-      "company": "coni+partner AG",
-      "location": "Zürich",
-      "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/risk-manager-it-data-governance-zurich-123392",
+      "title": "Head of AI",
+      "company": "Poesis",
+      "location": "Zurich",
+      "url": "https://www.arbeitnow.ch/jobs/companies/poesis/head-of-ai-zurich-88234",
       "source": "Arbeitnow",
       "matchScore": 0
     },
     {
-      "title": "Director/Senior Director Medical Affairs EMEA",
-      "company": "Scholarrock",
-      "location": "Zug",
-      "url": "https://www.arbeitnow.ch/jobs/companies/scholarrock/director-senior-director-medical-affairs-emea-zug-363637",
+      "title": "UI Designer - AI Neobank App",
+      "company": "Bjak",
+      "location": "Switzerland",
+      "url": "https://www.arbeitnow.ch/jobs/companies/bjak/ui-designer-ai-neobank-app-zurich-102529",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "AI & Work Transformation Lead",
+      "company": "Robin Radar",
+      "location": "Delft",
+      "url": "https://www.arbeitnow.nl/jobs/companies/robin-radar/ai-work-transformation-lead-the-hague-477500",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "(Senior) China Research Analyst",
+      "company": "Datenna BV",
+      "location": "Eindhoven, Noord-Brabant, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/datenna-bv/senior-china-research-analyst-eindhoven-273222",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Senior Legal Counsel - Product & AI (Part-time)",
+      "company": "Foleon",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/foleon/senior-legal-counsel-product-ai-part-time-amsterdam-147163",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Performance Marketing & AI Automation Intern",
+      "company": "Creative Clicks B.V.",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "url": "https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/performance-marketing-ai-automation-intern-amsterdam-119003",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Stagiair Creative",
+      "company": "Upfront",
+      "location": "Rotterdam, Zuid-Holland, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/upfront/stagiair-creative-rotterdam-233104",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Stagiair Voedselveiligheid & Kwaliteit",
+      "company": "Upfront",
+      "location": "Rotterdam, Zuid-Holland, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/upfront/stagiair-voedselveiligheid-kwaliteit-rotterdam-44039",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Stagiair Online Marketing",
+      "company": "Upfront",
+      "location": "Rotterdam, Zuid-Holland, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/upfront/stagiair-online-marketing-rotterdam-469899",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Stagiair Producer",
+      "company": "Upfront",
+      "location": "Rotterdam, Zuid-Holland, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/upfront/stagiair-producer-rotterdam-53324",
+      "source": "Arbeitnow",
+      "matchScore": 0
+    },
+    {
+      "title": "Stagiair Supply Chain",
+      "company": "Upfront",
+      "location": "Rotterdam, Zuid-Holland, Nederland",
+      "url": "https://www.arbeitnow.nl/jobs/companies/upfront/stagiair-supply-chain-rotterdam-92622",
       "source": "Arbeitnow",
       "matchScore": 0
     },
@@ -661,86 +787,6 @@
       "company": "Tomtom",
       "location": "Amsterdam, The Netherlands",
       "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-applied-scientist-amsterdam-the-netherlands-109643",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Stagiair Social project management StudioM",
-      "company": "wppmedia",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/wppmedia/stagiair-social-project-management-studiom-amsterdam-425176",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Manager Retail & Products met Commercial Excellence-ervaring",
-      "company": "IG&H",
-      "location": "Utrecht, Utrecht, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-manager-retail-products-met-commercial-excellence-ervaring-utrecht-233454",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Manager Retail & Products met Supply Chain-ervaring",
-      "company": "IG&H",
-      "location": "Utrecht, Utrecht, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/igh/senior-manager-retail-products-met-supply-chain-ervaring-utrecht-341426",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Werkstudent Pricing & Data Analytics",
-      "company": "Athora Netherlands",
-      "location": "Amsterdam, Noord-Holland, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/athora-netherlands/werkstudent-pricing-data-analytics-amsterdam-481598",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Hoofd Monteur - Beveiligingstechniek - Datacenters",
-      "company": "VDK Groep B.V.",
-      "location": "Assendelft, Noord-Holland, Nederland",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vdk-groep-bv/hoofd-monteur-beveiligingstechniek-datacenters-assendelft-238011",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Lead Copywriter | Email & Retention | Remote EU",
-      "company": "Oktoberagency",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/oktoberagency/lead-copywriter-email-retention-remote-eu-amsterdam-124023",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Email Copywriter | Dutch-speaking | Remote EU",
-      "company": "Oktoberagency",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/oktoberagency/email-copywriter-dutch-speaking-remote-eu-amsterdam-248198",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Email Copywriter | Remote EU",
-      "company": "Oktoberagency",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/oktoberagency/email-copywriter-remote-eu-amsterdam-411282",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Senior Email Retention Manager | DTC, Klaviyo, Lifecycle | Remote EU",
-      "company": "Oktoberagency",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/oktoberagency/senior-email-retention-manager-dtc-klaviyo-lifecycle-remote-eu-amsterdam-177422",
-      "source": "Arbeitnow",
-      "matchScore": 0
-    },
-    {
-      "title": "Paid Marketing Lead",
-      "company": "Trustoo",
-      "location": "Amsterdam",
-      "url": "https://www.arbeitnow.nl/jobs/companies/trustoo/paid-marketing-lead-amsterdam-101480",
       "source": "Arbeitnow",
       "matchScore": 0
     },
@@ -875,6 +921,6 @@
       "matchScore": 0
     }
   ],
-  "totalJobs": 79,
-  "lastUpdated": "2026-12-30T06:58:39.177059+00:00"
+  "totalJobs": 85,
+  "lastUpdated": "2026-12-31T07:02:36.790111+00:00"
 }
